@@ -1,0 +1,50 @@
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/ai_sync_db?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai
+    username: ai_app_user
+    password: CHANGE_ME_MYSQL_PRD
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  redis:
+    password: CHANGE_ME_REDIS
+    lettuce:
+      pool:
+        max-active: 8
+        max-wait: -1
+        max-idle: 500
+        min-idle: 0
+      client-options:
+        protocol: RESP2
+    database: 0
+    sentinel:
+      master: mymaster
+      nodes: 127.0.0.1:26381
+      password: CHANGE_ME_REDIS
+
+mybatis-plus:
+  mapper-locations: classpath*:mapper/**/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+powerjob:
+  worker:
+    # akka 工作端口，可选，默认 27777
+    akka-port: 2777
+    # 接入应用名称，用于分组隔离，推荐填写 本 Java 项目名称
+    app-name: ai-knowledge-server
+    # 调度服务器地址，IP:Port 或 域名，多值逗号分隔
+    server-address: 127.0.0.1:31898
+
+# Dify 知识库 API 配置（填写后启动）
+dify:
+  api:
+    baseUrl: http://dify-prd.example.internal                       # Dify 服务地址，不含 /v1（代码中已拼接）
+    apiKey:  dataset-0Lz4vKAXUcDEFwwutu7LQlnc                          # Dify 知识库 API 密钥，如 app-xxxxxxxxxxxx
+    connectTimeout: 5000
+    readTimeout: 30000
+    retryMaxAttempts: 3
+    retryInterval: 200
+    datasetPrefix:                                                   # 环境前缀，线上留空即可
+    embeddingModel: Qwen3-Embedding                           # 嵌入模型名称
+    embeddingModelProvider: langgenius/openai_api_compatible/openai_api_compatible            # 嵌入模型供应商
+

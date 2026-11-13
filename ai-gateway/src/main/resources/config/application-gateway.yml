@@ -1,0 +1,28 @@
+spring:
+  cloud:
+    gateway:
+      filter:
+        retry:
+          enabled: false
+      routes:
+        - id: ai-api-server
+          uri: ${app.route.ai-api-server:http://ai-api-server}
+          predicates:
+            - Path=/api/server/**
+          filters:
+            - RewritePath=/api/server/(?<segment>.*), /ai/server/${segment}
+            - AddResponseHeader=gateway,1
+        - id: ai-knowledge-server
+          uri: ${app.route.ai-knowledge-server:http://ai-knowledge-server}
+          predicates:
+            - Path=/api/knowledge/**
+          filters:
+            - RewritePath=/api/knowledge/(?<segment>.*), /ai/knowledge/${segment}
+            - AddResponseHeader=gateway,1
+        - id: ai-guide-server
+          uri: ${app.route.ai-guide-server:http://ai-guide-server}
+          predicates:
+            - Path=/api/guide/**
+          filters:
+            - RewritePath=/api/guide/(?<segment>.*), /ai/guide/${segment}
+            - AddResponseHeader=gateway,1

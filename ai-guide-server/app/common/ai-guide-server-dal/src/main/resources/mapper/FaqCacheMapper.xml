@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.guide.dal.mapper.FaqCacheMapper">
+
+    <select id="selectEnabledByHash" resultType="ps.lylb.ai.guide.dal.dataobject.FaqCacheDO">
+        SELECT *
+        FROM ews_ai_faq_cache
+        WHERE is_deleted = 0
+          AND enabled = 1
+          AND question_hash = #{questionHash}
+          AND (store_code = #{storeCode} OR store_code = '')
+        ORDER BY store_code DESC
+    </select>
+
+    <select id="selectEnabled" resultType="ps.lylb.ai.guide.dal.dataobject.FaqCacheDO">
+        SELECT *
+        FROM ews_ai_faq_cache
+        WHERE is_deleted = 0
+          AND enabled = 1
+    </select>
+
+    <select id="selectPageByCondition" resultType="ps.lylb.ai.guide.dal.dataobject.FaqCacheDO">
+        SELECT *
+        FROM ews_ai_faq_cache
+        WHERE is_deleted = 0
+        <if test="request.question != null and request.question != ''">
+            AND question LIKE CONCAT('%', #{request.question}, '%')
+        </if>
+        <if test="request.intentCode != null and request.intentCode != ''">
+            AND intent_code = #{request.intentCode}
+        </if>
+        <if test="request.enabled != null">
+            AND enabled = #{request.enabled}
+        </if>
+        ORDER BY hit_count DESC, create_time DESC
+    </select>
+
+    <update id="increaseHitCount">
+        UPDATE ews_ai_faq_cache
+        SET hit_count = hit_count + 1,
+            last_hit_time = NOW()
+        WHERE id = #{id}
+          AND is_deleted = 0
+    </update>
+
+</mapper>

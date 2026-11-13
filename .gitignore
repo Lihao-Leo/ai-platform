@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+*.npz
+target/
+.venv/
+venv/
+node_modules/
+.idea/
+*.iml
+.claude/

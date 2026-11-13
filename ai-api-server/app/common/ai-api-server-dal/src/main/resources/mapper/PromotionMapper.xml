@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.api.server.dal.mapper.PromotionMapper">
+
+    <resultMap id="BaseResultMap" type="ps.lylb.ai.api.server.dal.result.Promotion">
+        <id column="promotion_id_str" property="promotionIdStr"/>
+        <result column="promotion_name" property="promotionName"/>
+        <result column="store_codes" property="storeCodes"/>
+        <result column="exclude_store_codes" property="excludeStoreCodes"/>
+        <result column="start_time" property="startTime"/>
+        <result column="end_time" property="endTime"/>
+        <result column="delete_mark" property="deleteMark"/>
+        <result column="suspended" property="suspended"/>
+        <result column="item_ids" property="itemIds"/>
+    </resultMap>
+
+    <select id="selectBuyGiftByPromotionId" resultType="ps.lylb.ai.api.server.dal.result.BuyGiftItem">
+        SELECT bgi.ITEM_CODE, bgi.ITEM_NAME FROM ITF_WDC2LLMFM_ODS_DM_BUY_GIFT bg
+        LEFT JOIN ITF_WDC2LLMFM_ODS_DM_BUY_GIFT_ITEM bgi ON bg.id = bgi.activity_id AND bgi.`type` = 1
+        WHERE bg.PROMOTION_ID = #{promotionId}
+          AND bgi.id IS NOT NULL
+    </select>
+
+    <!-- 根据店铺号查询包含的活动ID列表 -->
+    <select id="selectIncludePromotionIdsByStoreNo" resultType="java.lang.String">
+        SELECT p.promotion_id_str FROM ITF_WDC2LLMFM_ODS_DM_PROMOTION p
+        LEFT JOIN ITF_WDC2LLMFM_ODS_DM_PROMOTION_TAG pt ON p.promotion_id_str = pt.promotion_id_str
+        WHERE (p.store_codes LIKE CONCAT('%', #{storeNo}, '%') OR p.store_codes = '0')
+          AND p.start_time &lt;= NOW()
+          AND p.end_time &gt;= NOW()
+          AND p.delete_mark = 0
+          AND pt.activity_status = 1
+          AND p.suspended = 0
+    </select>
+
+    <!-- 根据店铺号查询排除的活动ID列表 -->
+    <select id="selectExcludePromotionIdsByStoreNo" resultType="java.lang.String">
+        SELECT p.promotion_id_str FROM ITF_WDC2LLMFM_ODS_DM_PROMOTION p
+        LEFT JOIN ITF_WDC2LLMFM_ODS_DM_PROMOTION_TAG pt ON p.promotion_id_str = pt.promotion_id_str
+        WHERE p.exclude_store_codes LIKE CONCAT('%', #{storeNo}, '%')
+          AND p.start_time &lt;= NOW()
+          AND p.end_time &gt;= NOW()
+          AND p.delete_mark = 0
+          AND p.suspended = 1
+    </select>
+
+    <!-- 根据活动ID列表查询活动名称列表 -->
+    <select id="selectPromotionNamesByIds" resultType="java.lang.String">
+        SELECT DISTINCT promotion_name FROM ITF_WDC2LLMFM_ODS_DM_PROMOTION
+        WHERE promotion_id_str IN
+        <foreach collection="promotionIds" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </select>
+
+    <!-- 根据活动名称列表查询活动ID列表（模糊匹配） -->
+    <select id="selectPromotionIdsByNames" resultType="java.lang.String">
+        SELECT DISTINCT promotion_id_str
+        FROM ITF_WDC2LLMFM_ODS_DM_PROMOTION
+        WHERE
+        <foreach collection="promotionNames" item="name" separator=" OR ">
+            promotion_name LIKE CONCAT('%', #{name}, '%')
+        </foreach>
+    </select>
+
+    <!-- 根据活动ID列表和店铺号查询商品ID列表 -->
+    <select id="selectItemIdsByPromotionIdsAndStoreNo" resultType="java.lang.String">
+        SELECT p.item_ids FROM ITF_WDC2LLMFM_ODS_DM_PROMOTION p
+        LEFT JOIN ITF_WDC2LLMFM_ODS_DM_PROMOTION_TAG pt ON p.promotion_id_str = pt.promotion_id_str
+        WHERE p.promotion_id_str IN
+        <foreach collection="promotionIds" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+          AND (p.store_codes REGEXP #{storeNo} OR p.store_codes = '0')
+          AND p.item_ids IS NOT NULL
+          AND p.item_ids != ''
+          AND p.start_time &lt;= NOW()
+          AND p.end_time &gt;= NOW()
+          AND p.delete_mark = 0
+          AND pt.activity_status = 1
+          AND p.suspended = 0
+    </select>
+
+    <!-- 根据商品ID列表查询商品信息 -->
+    <select id="selectProductInfosByIds" resultType="ps.lylb.ai.api.server.dal.result.Product">
+        SELECT ITEM_IDNT AS id, BRAND_NAME AS brand, ITEM_DESC AS itemName
+        FROM ITF_WDC2LLMFM_PRODUCT
+        WHERE ITEM_IDNT IN
+        <foreach collection="itemIds" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+        LIMIT 50
+    </select>
+
+    <!-- 根据商品编码查询活动ID列表 -->
+    <select id="selectPromotionIdsByItemCode" resultType="java.lang.String">
+        SELECT DISTINCT promotion_id_str
+        FROM ITF_WDC2LLMFM_ODS_DM_PROMOTION
+        WHERE item_ids LIKE CONCAT('%', #{itemCode}, '%')
+    </select>
+
+    <!-- 根据活动ID列表和店铺号查询活动时间区间 -->
+    <select id="selectPromotionTimeIntervalsByPromotionIdsAndStoreNo" resultType="ps.lylb.ai.api.server.dal.result.PromotionTimeIntervals">
+        SELECT p.promotion_id_str AS promotionId, p.START_TIME AS promotionStartTime, p.END_TIME AS promotionEndTime
+        FROM ITF_WDC2LLMFM_ODS_DM_PROMOTION p
+        LEFT JOIN ITF_WDC2LLMFM_ODS_DM_PROMOTION_TAG pt ON p.promotion_id_str = pt.promotion_id_str
+        WHERE p.promotion_id_str IN
+        <foreach collection="promotionIds" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+        AND (p.store_codes REGEXP #{storeNo} OR p.store_codes = '0')
+        AND p.delete_mark = 0
+        AND pt.activity_status = 1
+        AND p.suspended = 0
+    </select>
+
+</mapper>

@@ -1,0 +1,62 @@
+spring:
+  autoconfigure:
+    exclude: tech.powerjob.worker.autoconfigure.PowerJobAutoConfiguration
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/ews_ai?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&rewriteBatchedStatements=true
+    username: root
+    password: CHANGE_ME_LOCAL_DB
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  redis:
+    host: 127.0.0.1
+    port: 6379
+    database: 0
+
+mybatis-plus:
+  mapper-locations: classpath*:mapper/**/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+powerjob:
+  worker:
+    # akka 工作端口，可选，默认 27777
+    akka-port: 2777
+    # 接入应用名称，用于分组隔离，推荐填写 本 Java 项目名称
+    app-name: ai-knowledge-server
+    # 调度服务器地址，IP:Port 或 域名，多值逗号分隔
+    server-address: 127.0.0.1:38352
+
+# Dify 知识库 API 配置（填写后启动）
+dify:
+  api:
+    baseUrl: http://mystore-ai.example.internal                        # Dify 服务地址，不含 /v1（代码中已拼接）
+    apiKey:  dataset-OOADCQW8mKnfSDQXwq7Ws1Le                          # Dify 知识库 API 密钥，如 app-xxxxxxxxxxxx
+    connectTimeout: 5000
+    readTimeout: 30000
+    retryMaxAttempts: 3
+    retryInterval: 200
+    datasetPrefix:                                                  # 环境前缀，线上留空即可
+    embeddingModel: text-embedding-v1                              # 嵌入模型名称
+    embeddingModelProvider: langgenius/tongyi/tongyi          # 嵌入模型供应商
+
+# ==== v2 知识生产线（P1）：chunk 级增量 + Milvus 双写 ====
+sync:
+  # chunk 同步模式: document(默认,v1文档级重建) / segment(segment级增量,依赖Dify segments API权限验证#1)
+  chunk-mode: segment
+milvus:
+  enabled: true
+  uri: http://host.docker.internal:19530
+  collection: guide_sku_activity
+embedding:
+  ollama:
+    url: http://127.0.0.1:11434
+    model: bge-m3
+    dim: 1024
+    batch-size: 16
+
+# ES 知识发布（本地 docker，ik 分词）
+es:
+  enabled: true
+  addresses:
+    - http://127.0.0.1:9200
+  index-prefix: guide_

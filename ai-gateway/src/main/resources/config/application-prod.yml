@@ -1,0 +1,38 @@
+spring:
+  redis:
+    password: CHANGE_ME_REDIS
+    lettuce:
+      pool:
+        max-active: 8
+        max-wait: -1
+        max-idle: 500
+        min-idle: 0
+      client-options:
+        protocol: RESP2
+    database: 0
+    sentinel:
+      master: mymaster
+      nodes: 127.0.0.1:26381
+      password: CHANGE_ME_REDIS
+
+  r2dbc:
+    url: r2dbc:mysql://127.0.0.1:3306/ai_sync_db?useSSL=false
+    username: ai_app_user
+    password: CHANGE_ME_MYSQL_PRD
+
+app:
+  id: ai-gateway
+#  route:
+#    ai-open-server: http://localhost:8080
+#    ai-knowledge-server: http://localhost:9005
+
+apollo:
+  meta: http://apollo-configservice:8080
+  bootstrap:
+    enabled: true
+
+# 限流配置（默认值，可通过 Apollo 动态覆盖）
+gateway:
+  ratelimit:
+    capacity: 20
+    rate: 20

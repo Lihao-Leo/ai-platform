@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.knowledge.dal.mapper.ChunkMappingMapper">
+
+    <select id="selectByMappingId" resultType="ps.lylb.ai.knowledge.dal.dataobject.ChunkMappingDO">
+        SELECT *
+        FROM ews_ai_knowledge_chunk_mapping
+        WHERE is_deleted = 0
+          AND mapping_id = #{mappingId}
+        ORDER BY chunk_index ASC
+    </select>
+
+    <select id="selectSyncedByConfigId" resultType="ps.lylb.ai.knowledge.dal.dataobject.ChunkMappingDO">
+        SELECT *
+        FROM ews_ai_knowledge_chunk_mapping
+        WHERE is_deleted = 0
+          AND config_id = #{configId}
+          AND sync_status = 'SYNCED'
+        ORDER BY source_id ASC, chunk_index ASC
+    </select>
+
+</mapper>

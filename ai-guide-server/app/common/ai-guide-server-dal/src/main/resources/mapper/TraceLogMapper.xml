@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.guide.dal.mapper.TraceLogMapper">
+
+    <select id="selectForCollect" resultType="ps.lylb.ai.guide.dal.dataobject.TraceLogDO">
+        SELECT *
+        FROM ews_ai_trace_log
+        WHERE 1 = 1
+        <if test="minLatencyMs != null">
+            AND latency_ms &gt;= #{minLatencyMs}
+        </if>
+        <if test="minTurnCount != null">
+            AND turn_count &gt;= #{minTurnCount}
+        </if>
+        <if test="excludeL0 != null and excludeL0">
+            AND degrade_level != 'L0'
+        </if>
+        ORDER BY create_time DESC
+    </select>
+
+</mapper>

@@ -1,0 +1,98 @@
+spring:
+  profiles:
+    active: testnew
+  application:
+    name: ai-guide-server
+  main:
+    allow-bean-definition-overriding: true
+  jackson:
+    time-zone: Asia/Shanghai
+    serialization:
+      write-dates-as-timestamps: true
+  servlet:
+    multipart:
+      enabled: false
+
+server:
+  application:
+    name: ai-guide-server
+  port: 9006
+  servlet:
+    context-path: /ai/guide
+
+mybatis-plus:
+  mapper-locations: classpath*:mapper/**/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: prometheus, health
+    shutdown:
+      enabled: false
+  metrics:
+    tags:
+      application: ${spring.application.name}
+
+app:
+  id: ${spring.application.name}
+
+# ==== 导购链路核心参数（Apollo 可覆盖）====
+guide:
+  # 端到端 P95 预算与各 stage 分解(ms)
+  deadline:
+    total-ms: 1700
+    l1-ms: 20
+    l2-ms: 60
+    l3-ms: 280
+    l35-ms: 300
+    l4-ms: 900
+    governor-ms: 150
+  # L3.5 核验
+  verify:
+    timeout-ms: 250
+    pool-n: 20
+    top-n: 5
+    max-supplement-rounds: 2
+    min-deadline-remaining-ms: 400
+  # L3 检索
+  retrieval:
+    es-top-n: 20
+    milvus-top-n: 20
+    rrf-k: 60
+  # R4 字段级 TTL 缓存（秒）
+  cache:
+    ttl-sale-seconds: 300
+    ttl-price-seconds: 60
+    ttl-stock-seconds: 30
+    ttl-activity-seconds: 300
+    activity-edge-force-minutes: 10
+  session:
+    ttl-minutes: 30
+  idempotent:
+    ttl-minutes: 10
+  ratelimit:
+    capacity: 20
+    rate: 20
+  # R1 唯一例外开关：输出治理失败重试（触发率目标≤5%）
+  governor:
+    retry-enabled: true
+  # 规则缓存刷新周期(秒)
+  rule-cache:
+    refresh-seconds: 30
+  # 降级联测故障注入（仅 local 开放）
+  chaos:
+    dify-fail: false
+    verify-fail: false
+    retrieval-fail: false
+  # 敏感词（逗号分隔，Apollo 覆盖）
+  sensitive:
+    words: "裸,赌,毒品"
+
+logging:
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] [%X{traceId:-}] %-5level %logger{36} - %msg%n"
+  level:
+    ps.lylb.ai: debug

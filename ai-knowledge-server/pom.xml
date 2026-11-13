@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>ps.lylb</groupId>
+	<artifactId>ai-knowledge-server</artifactId>
+	<packaging>pom</packaging>
+	<version>1.0.0-RELEASE</version>
+	<name>ai-knowledge-server</name>
+	<description>AI知识库服务</description>
+
+	<properties>
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<maven.compiler.encoding>UTF-8</maven.compiler.encoding>
+		<java.version>11</java.version>
+		<maven.compiler.source>11</maven.compiler.source>
+		<maven.compiler.target>11</maven.compiler.target>
+		<spring-boot.version>2.6.6</spring-boot.version>
+		<spring-cloud.version>2021.0.1</spring-cloud.version>
+		<fastjson.version>1.2.83</fastjson.version>
+		<guava-versin>32.1.3-jre</guava-versin>
+		<orika-core-versin>1.5.0</orika-core-versin>
+		<apollo.client.version>1.7.0</apollo.client.version>
+		<facade.version>1.1.0-RELEASE</facade.version>
+		<mybatis-plus.version>3.5.2</mybatis-plus.version>
+		<rocketmq-spring.version>2.2.3</rocketmq-spring.version>
+		<powerjob.version>4.3.3</powerjob.version>
+	</properties>
+
+	<modules>
+		<module>ai-knowledge-server-web</module>
+		<module>app/ai-knowledge-server-biz</module>
+		<module>app/core/ai-knowledge-server-service</module>
+		<module>app/core/ai-knowledge-server-model</module>
+		<module>app/common/ai-knowledge-server-dal</module>
+		<module>app/common/ai-knowledge-server-util</module>
+		<module>app/service/ai-knowledge-server-integration</module>
+		<module>app/service/ai-knowledge-server-facade</module>
+	</modules>
+
+	<dependencyManagement>
+		<dependencies>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-knowledge-server-web</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-knowledge-server-biz</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-knowledge-server-service</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-knowledge-server-model</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-knowledge-server-integration</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-knowledge-server-facade</artifactId>
+				<version>${facade.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-knowledge-server-util</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-knowledge-server-dal</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>org.springframework.boot</groupId>
+				<artifactId>spring-boot-dependencies</artifactId>
+				<version>${spring-boot.version}</version>
+				<type>pom</type>
+				<scope>import</scope>
+			</dependency>
+			<dependency>
+				<groupId>org.springframework.cloud</groupId>
+				<artifactId>spring-cloud-dependencies</artifactId>
+				<version>${spring-cloud.version}</version>
+				<type>pom</type>
+				<scope>import</scope>
+			</dependency>
+				<dependency>
+				<groupId>com.alibaba</groupId>
+				<artifactId>fastjson</artifactId>
+				<version>${fastjson.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>com.google.guava</groupId>
+				<artifactId>guava</artifactId>
+				<version>${guava-versin}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>cn.hutool</groupId>
+				<artifactId>hutool-all</artifactId>
+				<version>5.6.5</version>
+			</dependency>
+
+			<dependency>
+				<groupId>commons-collections</groupId>
+				<artifactId>commons-collections</artifactId>
+				<version>3.2.2</version>
+			</dependency>
+
+			<dependency>
+				<groupId>org.springframework.boot</groupId>
+				<artifactId>spring-boot-starter-actuator</artifactId>
+				<version>${spring-boot.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>io.github.mweirauch</groupId>
+				<artifactId>micrometer-jvm-extras</artifactId>
+				<version>0.2.0</version>
+			</dependency>
+
+			<dependency>
+				<groupId>ma.glasnost.orika</groupId>
+				<artifactId>orika-core</artifactId>
+				<version>${orika-core-versin}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>com.github.ulisesbocchio</groupId>
+				<artifactId>jasypt-spring-boot-starter</artifactId>
+				<version>3.0.5</version>
+			</dependency>
+
+			<dependency>
+				<groupId>com.ctrip.framework.apollo</groupId>
+				<artifactId>apollo-client</artifactId>
+				<version>${apollo.client.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>com.baomidou</groupId>
+				<artifactId>mybatis-plus-boot-starter</artifactId>
+				<version>${mybatis-plus.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>org.apache.rocketmq</groupId>
+				<artifactId>rocketmq-spring-boot-starter</artifactId>
+				<version>${rocketmq-spring.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>tech.powerjob</groupId>
+				<artifactId>powerjob-worker-spring-boot-starter</artifactId>
+				<version>${powerjob.version}</version>
+			</dependency>
+
+		</dependencies>
+	</dependencyManagement>
+
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<version>3.8.1</version>
+				<configuration>
+					<source>${java.version}</source>
+					<target>${java.version}</target>
+					<encoding>UTF-8</encoding>
+					<annotationProcessorPaths>
+						<path>
+							<groupId>org.projectlombok</groupId>
+							<artifactId>lombok</artifactId>
+							<version>1.18.32</version>
+						</path>
+					</annotationProcessorPaths>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+
+	<distributionManagement>
+		<repository>
+			<id>maven-releases</id>
+			<name>Internal Release Repository</name>
+			<url>http://nexus.example.com:9001/repository/maven-releases</url>
+		</repository>
+		<snapshotRepository>
+			<id>maven-snapshots</id>
+			<name>Internal Snapshot Repository</name>
+			<url>http://nexus.example.com:9001/repository/maven-snapshots</url>
+		</snapshotRepository>
+	</distributionManagement>
+
+	<repositories>
+		<repository>
+			<id>center</id>
+			<name>01lb maven</name>
+			<url>http://nexus.example.com:9001/repository/maven-public/</url>
+			<layout>default</layout>
+		</repository>
+	</repositories>
+
+</project>

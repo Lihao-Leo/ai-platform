@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.guide.dal.mapper.MessageFactMapper">
+
+    <resultMap id="BaseResultMap" type="ps.lylb.ai.guide.dal.dataobject.MessageFactDO">
+        <id column="id" property="id"/>
+        <result column="message_id" property="messageId"/>
+        <result column="session_id" property="sessionId"/>
+        <result column="user_id" property="userId"/>
+        <result column="store_code" property="storeCode"/>
+        <result column="trace_id" property="traceId"/>
+        <result column="source_id" property="sourceId"/>
+        <result column="source_type" property="sourceType"/>
+        <result column="grade" property="grade"/>
+        <result column="fact_fields" property="factFields"/>
+        <result column="fact_status" property="factStatus"/>
+        <result column="snapshot_at" property="snapshotAt"/>
+        <result column="excluded" property="excluded"/>
+        <result column="exclude_reason" property="excludeReason"/>
+        <result column="answer_quoted" property="answerQuoted"/>
+        <result column="verify_cost_ms" property="verifyCostMs"/>
+        <result column="verify_batch_id" property="verifyBatchId"/>
+        <result column="degrade_level" property="degradeLevel"/>
+        <result column="is_deleted" property="isDeleted"/>
+        <result column="create_by" property="createBy"/>
+        <result column="update_by" property="updateBy"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+    <insert id="batchInsert">
+        INSERT INTO ews_ai_message_fact
+            (id, message_id, session_id, user_id, store_code, trace_id,
+             source_id, source_type, grade, fact_fields, fact_status, snapshot_at,
+             excluded, exclude_reason, answer_quoted, verify_cost_ms, verify_batch_id,
+             degrade_level, create_by, update_by)
+        VALUES
+        <foreach collection="list" item="item" separator=",">
+            (#{item.id}, #{item.messageId}, #{item.sessionId}, #{item.userId}, #{item.storeCode}, #{item.traceId},
+             #{item.sourceId}, #{item.sourceType}, #{item.grade}, #{item.factFields}, #{item.factStatus},
+             #{item.snapshotAt}, #{item.excluded}, #{item.excludeReason}, #{item.answerQuoted},
+             #{item.verifyCostMs}, #{item.verifyBatchId}, #{item.degradeLevel}, #{item.createBy}, #{item.updateBy})
+        </foreach>
+    </insert>
+
+</mapper>

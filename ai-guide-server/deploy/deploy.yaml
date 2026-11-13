@@ -1,0 +1,59 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ai-guide-server
+  labels:
+    app: ai-guide-server
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: ai-guide-server
+  template:
+    metadata:
+      labels:
+        app: ai-guide-server
+    spec:
+      containers:
+        - name: ai-guide-server
+          image: CHANGE_ME_REGISTRY/ai-guide-server:latest
+          ports:
+            - containerPort: 9006
+          env:
+            - name: profiles
+              value: "prod"
+            - name: JAVA_OPTS
+              value: "-Xms1g -Xmx1g -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -Duser.timezone=GMT+8"
+          readinessProbe:
+            httpGet:
+              path: /ai/guide/actuator/health
+              port: 9006
+            initialDelaySeconds: 30
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /ai/guide/actuator/health
+              port: 9006
+            initialDelaySeconds: 60
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 500m
+              memory: 1Gi
+            limits:
+              cpu: "2"
+              memory: 2Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ai-guide-server
+  labels:
+    app: ai-guide-server
+spec:
+  selector:
+    app: ai-guide-server
+  ports:
+    - port: 80
+      targetPort: 9006
+      name: http

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.guide.dal.mapper.IntentConfigMapper">
+
+    <select id="selectEnabled" resultType="ps.lylb.ai.guide.dal.dataobject.IntentConfigDO">
+        SELECT *
+        FROM ews_ai_intent_config
+        WHERE is_deleted = 0
+          AND enabled = 1
+        ORDER BY priority DESC
+    </select>
+
+    <select id="selectPageByCondition" resultType="ps.lylb.ai.guide.dal.dataobject.IntentConfigDO">
+        SELECT *
+        FROM ews_ai_intent_config
+        WHERE is_deleted = 0
+        <if test="request.intentCode != null and request.intentCode != ''">
+            AND intent_code LIKE CONCAT('%', #{request.intentCode}, '%')
+        </if>
+        <if test="request.intentName != null and request.intentName != ''">
+            AND intent_name LIKE CONCAT('%', #{request.intentName}, '%')
+        </if>
+        <if test="request.enabled != null">
+            AND enabled = #{request.enabled}
+        </if>
+        ORDER BY priority DESC, create_time DESC
+    </select>
+
+</mapper>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.guide.dal.mapper.RouteRuleMapper">
+
+    <select id="selectEnabledOrderByPriority" resultType="ps.lylb.ai.guide.dal.dataobject.RouteRuleDO">
+        SELECT *
+        FROM ews_ai_route_rule
+        WHERE is_deleted = 0
+          AND enabled = 1
+        ORDER BY priority DESC
+    </select>
+
+    <select id="selectPageByCondition" resultType="ps.lylb.ai.guide.dal.dataobject.RouteRuleDO">
+        SELECT *
+        FROM ews_ai_route_rule
+        WHERE is_deleted = 0
+        <if test="request.ruleName != null and request.ruleName != ''">
+            AND rule_name LIKE CONCAT('%', #{request.ruleName}, '%')
+        </if>
+        <if test="request.matchType != null and request.matchType != ''">
+            AND match_type = #{request.matchType}
+        </if>
+        <if test="request.enabled != null">
+            AND enabled = #{request.enabled}
+        </if>
+        ORDER BY priority DESC, create_time DESC
+    </select>
+
+</mapper>

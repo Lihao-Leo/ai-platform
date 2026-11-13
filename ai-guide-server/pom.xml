@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>ps.lylb</groupId>
+	<artifactId>ai-guide-server</artifactId>
+	<packaging>pom</packaging>
+	<version>1.0.0-RELEASE</version>
+	<name>ai-guide-server</name>
+	<description>AI导购目标态链路服务（L1接入网关/L2理解/L3检索/L3.5事实核验/L4生成对接/输出治理）</description>
+
+	<properties>
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<maven.compiler.encoding>UTF-8</maven.compiler.encoding>
+		<java.version>11</java.version>
+		<maven.compiler.source>11</maven.compiler.source>
+		<maven.compiler.target>11</maven.compiler.target>
+		<spring-boot.version>2.6.6</spring-boot.version>
+		<apollo.client.version>1.7.0</apollo.client.version>
+		<mybatis-plus.version>3.5.2</mybatis-plus.version>
+		<lombok.version>1.18.42</lombok.version>
+		<hutool.version>5.6.5</hutool.version>
+		<elasticsearch.version>7.15.2</elasticsearch.version>
+		<milvus-sdk.version>2.3.4</milvus-sdk.version>
+	</properties>
+
+	<modules>
+		<module>ai-guide-server-web</module>
+		<module>app/ai-guide-server-biz</module>
+		<module>app/core/ai-guide-server-service</module>
+		<module>app/core/ai-guide-server-model</module>
+		<module>app/common/ai-guide-server-dal</module>
+		<module>app/common/ai-guide-server-util</module>
+		<module>app/service/ai-guide-server-integration</module>
+		<module>app/service/ai-guide-server-facade</module>
+	</modules>
+
+	<dependencyManagement>
+		<dependencies>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-guide-server-web</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-guide-server-biz</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-guide-server-service</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-guide-server-model</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-guide-server-integration</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-guide-server-facade</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-guide-server-util</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>ps.lylb</groupId>
+				<artifactId>ai-guide-server-dal</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>org.springframework.boot</groupId>
+				<artifactId>spring-boot-dependencies</artifactId>
+				<version>${spring-boot.version}</version>
+				<type>pom</type>
+				<scope>import</scope>
+			</dependency>
+
+			<dependency>
+				<groupId>com.baomidou</groupId>
+				<artifactId>mybatis-plus-boot-starter</artifactId>
+				<version>${mybatis-plus.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>cn.hutool</groupId>
+				<artifactId>hutool-all</artifactId>
+				<version>${hutool.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>com.ctrip.framework.apollo</groupId>
+				<artifactId>apollo-client</artifactId>
+				<version>${apollo.client.version}</version>
+			</dependency>
+
+			<!-- 钉住 guava ≥31：milvus-sdk 依赖新版 Preconditions API -->
+			<dependency>
+				<groupId>com.google.guava</groupId>
+				<artifactId>guava</artifactId>
+				<version>32.1.3-jre</version>
+			</dependency>
+
+			<dependency>
+				<groupId>org.elasticsearch.client</groupId>
+				<artifactId>elasticsearch-rest-high-level-client</artifactId>
+				<version>${elasticsearch.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>io.milvus</groupId>
+				<artifactId>milvus-sdk-java</artifactId>
+				<version>${milvus-sdk.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>org.apache.rocketmq</groupId>
+				<artifactId>rocketmq-spring-boot-starter</artifactId>
+				<version>2.2.3</version>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
+
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<version>3.8.1</version>
+				<configuration>
+					<source>${java.version}</source>
+					<target>${java.version}</target>
+					<encoding>UTF-8</encoding>
+					<annotationProcessorPaths>
+						<path>
+							<groupId>org.projectlombok</groupId>
+							<artifactId>lombok</artifactId>
+							<version>${lombok.version}</version>
+						</path>
+					</annotationProcessorPaths>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+
+	<distributionManagement>
+		<repository>
+			<id>maven-releases</id>
+			<name>Internal Release Repository</name>
+			<url>http://nexus.example.com:9001/repository/maven-releases</url>
+		</repository>
+		<snapshotRepository>
+			<id>maven-snapshots</id>
+			<name>Internal Snapshot Repository</name>
+			<url>http://nexus.example.com:9001/repository/maven-snapshots</url>
+		</snapshotRepository>
+	</distributionManagement>
+
+	<repositories>
+		<repository>
+			<id>center</id>
+			<name>01lb maven</name>
+			<url>http://nexus.example.com:9001/repository/maven-public/</url>
+			<layout>default</layout>
+		</repository>
+	</repositories>
+
+</project>

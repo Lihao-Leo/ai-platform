@@ -1,0 +1,60 @@
+# AI网关应用主配置文件
+# 定义服务器行为、Spring框架配置、云网关设置、监控管理等核心参数
+server:
+  shutdown: graceful
+  port: 8080
+
+# Spring框架相关配置
+spring:
+  profiles:
+    active: testnew
+    include: gateway
+  application:
+    name: ai-gateway
+  main:
+    allow-bean-definition-overriding: true
+  codec:
+    max-in-memory-size: 20MB
+  jmx:
+    enabled: false
+  lifecycle:
+    timeout-per-shutdown-phase: 30s
+  cloud:
+    gateway:
+      httpclient:
+        connect-timeout: 5000
+        response-timeout: 5s
+      filter:
+        retry:
+          enabled: false
+
+# Actuator监控管理端点配置
+management:
+  endpoints:
+    web:
+      exposure:
+        include: prometheus, health, gateway
+    shutdown:
+      enabled: false
+  metrics:
+    export:
+      simple:
+        enabled: false
+    tags:
+      application: ${spring.application.name}
+
+# 日志级别配置
+logging:
+  level:
+    root: info
+    ps.lylb.ai: debug
+
+# Jasypt加密器配置，用于敏感配置项加密
+jasypt:
+  encryptor:
+    algorithm: PBEWithMD5AndDES
+    iv-generator-classname: org.jasypt.iv.NoIvGenerator
+
+# 应用自定义配置
+app:
+  id: ${spring.application.name}

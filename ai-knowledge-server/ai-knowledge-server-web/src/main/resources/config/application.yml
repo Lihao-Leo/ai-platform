@@ -1,0 +1,75 @@
+spring:
+  profiles:
+    active: testnew
+  application:
+    name: ai-knowledge-server
+  main:
+    allow-bean-definition-overriding: true
+  jackson:
+    time-zone: Asia/Shanghai
+    serialization:
+      write-dates-as-timestamps: true
+  servlet:
+    multipart:
+      enabled: true
+      max-request-size: 100MB
+      max-file-size: 20MB
+
+exception:
+  config:
+    showErrorDetail: true
+
+server:
+  application:
+    name: ai-knowledge-server
+  port: 9005
+  servlet:
+    context-path: /ai/knowledge
+
+feign:
+  client:
+    config:
+      default:
+        connectTimeout: 30000
+        readTimeout: 30000
+  httpclient:
+    connection-timeout: 30000
+    connection-timer-repeat: 30000
+    enabled: true
+    max-connections: 200
+    max-connections-per-route: 50
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: prometheus, health
+    shutdown:
+      enabled: false
+  metrics:
+    export:
+      simple:
+        enabled: false
+    tags:
+      application: ${spring.application.name}
+
+jasypt:
+  encryptor:
+    algorithm: PBEWithMD5AndDES
+    iv-generator-classname: org.jasypt.iv.NoIvGenerator
+
+app:
+  id: ${spring.application.name}
+
+# Dify 知识库 API 配置
+dify:
+  api:
+    baseUrl: http://mystore-ai.example.internal
+    apiKey: dataset-OOADCQW8mKnfSDQXwq7Ws1Le
+    connectTimeout: 5000
+    readTimeout: 30000
+    retryMaxAttempts: 3
+    retryInterval: 200
+    datasetPrefix:
+    embeddingModel: text-embedding-v4
+    embeddingModelProvider: langgenius/tongyi/tongyi

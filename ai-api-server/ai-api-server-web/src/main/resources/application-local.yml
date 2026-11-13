@@ -1,0 +1,97 @@
+server:
+  tomcat:
+    mbeanregistry:
+      enabled: true
+    accept-count: 100
+    threads:
+      min-spare: 50  #tomcat工作线程的最小数量
+      max: 300       #tomcat工作线程的最大数量
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/ai_uat_db?useUnicode=true&serverTimezone=Asia/Shanghai&useSSL=false&characterEncoding=utf8
+    username: ai_uat_db
+    password: CHANGE_ME_MYSQL_UAT
+    hikari:
+      connection-test-query: select 1
+      max-lifetime: 120000 # 最大存活周期，0表示不过期
+      idle-timeout: 30000 # idle-timeout+1需<max-lifetime>
+      maximum-pool-size: 20 # 最大连接数
+      minimum-idle: 5
+      connection-timeout: 20000
+      auto-commit: true #autoCommit配置从池返回的连接的默认自动提交行为
+      pool-name: ${spring.application.name}
+
+  redis:
+    password: CHANGE_ME_REDIS_UAT
+    lettuce:
+      pool:
+        max-active: 8
+        max-wait: -1
+        max-idle: 500
+        min-idle: 0
+      client-options:
+        protocol: RESP2
+    database: 0
+    sentinel:
+      master: mymaster
+      nodes: 127.0.0.1:26382
+      password: CHANGE_ME_REDIS_UAT
+
+  jackson:
+    time-zone: Asia/Shanghai
+    serialization:
+      write-dates-as-timestamps: true
+
+auth:
+  flag: false #是否开启认证拦截器，true或空时开启，否则关闭
+  exclude: /login,/auth,/getMockRequest,/error,/api/* #不拦截路径
+
+feign:
+  client:
+    config:
+      default:
+        connectTimeout: 5000
+        readTimeout: 6000
+  httpclient:
+    connection-timeout: 3000
+    connection-timer-repeat: 3000
+    enabled: true
+    max-connections: 200
+    max-connections-per-route: 50
+
+rocketmq:
+  name-server: 127.0.0.1:9876,127.0.0.1:9876
+  producer:
+    group: ${spring.application.name}
+
+management:
+  health:
+    db:
+      enabled: false
+  endpoints:
+    web:
+      exposure:
+        include: prometheus, health
+    shutdown:
+      enabled: false
+  metrics:
+    export:
+      simple:
+        enabled: false
+    tags:
+      application: ${spring.application.name}
+
+#apollo:
+#  meta: http://127.0.0.1:30919
+#  bootstrap:
+#    enabled: true
+
+logging:
+  level:
+    ps.lylb: debug
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl #sql日志打印输出，生产环境不要使用

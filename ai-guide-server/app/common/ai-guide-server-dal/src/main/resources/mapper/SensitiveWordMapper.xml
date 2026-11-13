@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.guide.dal.mapper.SensitiveWordMapper">
+
+    <select id="selectEnabled" resultType="ps.lylb.ai.guide.dal.dataobject.SensitiveWordDO">
+        SELECT *
+        FROM ews_ai_sensitive_word
+        WHERE is_deleted = 0
+          AND enabled = 1
+    </select>
+
+</mapper>

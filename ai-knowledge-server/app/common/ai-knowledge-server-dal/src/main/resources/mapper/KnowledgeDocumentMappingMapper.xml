@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.knowledge.dal.mapper.KnowledgeDocumentMappingMapper">
+
+    <select id="selectSyncedByConfigId" resultType="ps.lylb.ai.knowledge.dal.dataobject.KnowledgeDocumentMappingDO">
+        SELECT * FROM ews_ai_knowledge_document_mapping
+        WHERE is_deleted = 0
+          AND config_id = #{configId}
+          AND dataset_id = #{datasetId}
+          AND sync_status = 'SYNCED'
+        ORDER BY source_id
+    </select>
+
+    <select id="selectOrphanedByConfigId" resultType="ps.lylb.ai.knowledge.dal.dataobject.KnowledgeDocumentMappingDO">
+        SELECT * FROM ews_ai_knowledge_document_mapping
+        WHERE is_deleted = 0
+          AND config_id = #{configId}
+          AND dataset_id = #{datasetId}
+          AND sync_status = 'SYNCED'
+        <if test="activeSourceIds != null and activeSourceIds.size() > 0">
+            AND source_id NOT IN
+            <foreach collection="activeSourceIds" item="sid" open="(" separator="," close=")">
+                #{sid}
+            </foreach>
+        </if>
+        ORDER BY source_id
+    </select>
+
+</mapper>

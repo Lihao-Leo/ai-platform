@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.knowledge.dal.mapper.SyncFailDetailMapper">
+
+    <select id="selectPageByRecordId" resultType="ps.lylb.ai.knowledge.dal.dataobject.SyncFailDetailDO">
+        SELECT * FROM ews_ai_sync_fail_detail
+        WHERE is_deleted = 0
+          AND record_id = #{recordId}
+        ORDER BY create_time DESC
+    </select>
+
+</mapper>

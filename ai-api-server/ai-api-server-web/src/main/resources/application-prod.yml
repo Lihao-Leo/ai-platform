@@ -1,0 +1,92 @@
+server:
+  tomcat:
+    mbeanregistry:
+      enabled: true
+    accept-count: 100
+    threads:
+      min-spare: 50  #tomcat工作线程的最小数量
+      max: 500       #tomcat工作线程的最大数量
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/ai_sync_db?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai
+    username: ai_app_user
+    password: CHANGE_ME_MYSQL_PRD
+    hikari:
+      connection-test-query: select 1
+      max-lifetime: 120000 # 最大存活周期，0表示不过期
+      idle-timeout: 30000 # idle-timeout+1需<max-lifetime>
+      maximum-pool-size: 100 # 最大连接数
+      minimum-idle: 5
+      connection-timeout: 20000
+      auto-commit: true #autoCommit配置从池返回的连接的默认自动提交行为
+      pool-name: ${spring.application.name}
+
+  redis:
+    password: CHANGE_ME_REDIS
+    lettuce:
+      pool:
+        max-active: 8
+        max-wait: -1
+        max-idle: 500
+        min-idle: 0
+      client-options:
+        protocol: RESP2
+    database: 0
+    sentinel:
+      master: mymaster
+      nodes: 127.0.0.1:26381
+      password: CHANGE_ME_REDIS
+
+  jackson:
+    time-zone: Asia/Shanghai
+    serialization:
+      write-dates-as-timestamps: true
+
+auth:
+  flag: false #是否开启认证拦截器，true或空时开启，否则关闭
+  exclude: /login,/auth,/getMockRequest,/error,/api/* #不拦截路径
+
+feign:
+  client:
+    config:
+      default:
+        connectTimeout: 5000
+        readTimeout: 6000
+  httpclient:
+    connection-timeout: 3000
+    connection-timer-repeat: 3000
+    enabled: true
+    max-connections: 200
+    max-connections-per-route: 50
+
+management:
+  health:
+    db:
+      enabled: false
+  endpoints:
+    web:
+      exposure:
+        include: prometheus, health
+    shutdown:
+      enabled: false
+  metrics:
+    export:
+      simple:
+        enabled: false
+    tags:
+      application: ${spring.application.name}
+
+# partner 开放平台接入（门店信息对外接口内部代理用）
+# 生产环境的 secret 建议走 Apollo，不要提交真实密钥到仓库
+partner:
+  openapi:
+    base-url: http://partner-openapi-prd.example.com
+    app-id: partner_app_prd
+    secret: CHANGE_ME_PARTNER_SECRET
+    token-path: /openapi/api/token/v2
+    store-list-path: /openapi/api/staff/new/interface/getStoreListByCodes
+    connect-timeout-ms: 8000
+    read-timeout-ms: 20000
+

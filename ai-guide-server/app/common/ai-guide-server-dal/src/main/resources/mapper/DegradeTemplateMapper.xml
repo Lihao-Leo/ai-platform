@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="ps.lylb.ai.guide.dal.mapper.DegradeTemplateMapper">
+
+    <select id="selectEnabled" resultType="ps.lylb.ai.guide.dal.dataobject.DegradeTemplateDO">
+        SELECT *
+        FROM ews_ai_degrade_template
+        WHERE is_deleted = 0
+          AND enabled = 1
+    </select>
+
+    <select id="selectPageByCondition" resultType="ps.lylb.ai.guide.dal.dataobject.DegradeTemplateDO">
+        SELECT *
+        FROM ews_ai_degrade_template
+        WHERE is_deleted = 0
+        <if test="request.templateName != null and request.templateName != ''">
+            AND template_name LIKE CONCAT('%', #{request.templateName}, '%')
+        </if>
+        <if test="request.scene != null and request.scene != ''">
+            AND scene = #{request.scene}
+        </if>
+        <if test="request.enabled != null">
+            AND enabled = #{request.enabled}
+        </if>
+        ORDER BY create_time DESC
+    </select>
+
+</mapper>
