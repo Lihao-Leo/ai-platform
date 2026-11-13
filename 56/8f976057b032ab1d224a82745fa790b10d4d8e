@@ -1,0 +1,1097 @@
+ai-api-server/.gitignore
+  s_e678de9f4144e6::t_1caadbd778fa8f 1-16
+ai-api-server/Dockerfile
+  s_e678de9f4144e6::t_5fc76d359346d7 1-14
+ai-api-server/ai-api-server-web/pom.xml
+  s_e678de9f4144e6::t_32e0a808d3d8c1 1-123
+ai-api-server/ai-api-server-web/src/main/java/ps/lylb/ai/api/server/web/.gitkeep
+  s_e678de9f4144e6::t_28ead12e6d1665 1-3
+ai-api-server/ai-api-server-web/src/main/java/ps/lylb/ai/api/server/web/Application.java
+  s_e678de9f4144e6::t_ba9b0b01301a61 1-23
+ai-api-server/ai-api-server-web/src/main/java/ps/lylb/ai/api/server/web/config/MybatisPlusConfig.java
+  s_e678de9f4144e6::t_54329cc746d285 1-34
+ai-api-server/ai-api-server-web/src/main/java/ps/lylb/ai/api/server/web/exception/BusinessException.java
+  s_e678de9f4144e6::t_434c68c49d4121 1-41
+ai-api-server/ai-api-server-web/src/main/java/ps/lylb/ai/api/server/web/exception/GlobalExceptionHandler.java
+  s_e678de9f4144e6::t_d865b7682cff89 1-51
+ai-api-server/ai-api-server-web/src/main/java/ps/lylb/ai/api/server/web/log/BaseAop.java
+  s_e678de9f4144e6::t_599695d0234bc4 1-24
+ai-api-server/ai-api-server-web/src/main/java/ps/lylb/ai/api/server/web/log/BaseLog.java
+  s_e678de9f4144e6::t_c2aa5c1302da29 1-49
+ai-api-server/ai-api-server-web/src/main/java/ps/lylb/ai/api/server/web/log/JacksonBuilder.java
+  s_e678de9f4144e6::t_303d46326c5fd2 1-67
+ai-api-server/ai-api-server-web/src/main/java/ps/lylb/ai/api/server/web/log/RequestLogAop.java
+  s_e678de9f4144e6::t_a9be5f98f0f6a2 1-58
+ai-api-server/ai-api-server-web/src/main/resources/.gitkeep
+  s_e678de9f4144e6::t_20cf97a43c645b 1-3
+ai-api-server/ai-api-server-web/src/main/resources/application-local.yml
+  s_e678de9f4144e6::t_a048df6084d482 1-97
+ai-api-server/ai-api-server-web/src/main/resources/application-prod.yml
+  s_e678de9f4144e6::t_6796385d3e3ef2 1-92
+ai-api-server/ai-api-server-web/src/main/resources/application-testnew.yml
+  s_e678de9f4144e6::t_e333cc2682ddf6 1-97
+ai-api-server/ai-api-server-web/src/main/resources/application.yml
+  s_e678de9f4144e6::t_6177df689b6dad 1-69
+ai-api-server/ai-api-server-web/src/test/java/ps/lylb/ai/api/server/ApplicationTest.java
+  s_e678de9f4144e6::t_27409dcb952b7e 1-20
+ai-api-server/ai-api-server-web/src/test/java/ps/lylb/ai/api/server/biz/facade/PromotionFacadeApiTest.java
+  s_e678de9f4144e6::t_123d05768dba27 1-115
+ai-api-server/app/ai-api-server-biz/pom.xml
+  s_e678de9f4144e6::t_4b5f92fc764f03 1-43
+ai-api-server/app/ai-api-server-biz/src/main/java/ps/lylb/ai/api/server/biz/.gitkeep
+  s_e678de9f4144e6::t_c2330f82880e76 1-3
+ai-api-server/app/ai-api-server-biz/src/main/java/ps/lylb/ai/api/server/biz/facade/PromotionFacadeApiImpl.java
+  s_e678de9f4144e6::t_13cb72a3916ac2 1-60
+ai-api-server/app/ai-api-server-biz/src/main/java/ps/lylb/ai/api/server/biz/facade/StoreFacadeApiImpl.java
+  s_e678de9f4144e6::t_18869d7cd54e0a 1-33
+ai-api-server/app/ai-api-server-biz/src/main/java/ps/lylb/ai/api/server/biz/service/PromotionBizService.java
+  s_e678de9f4144e6::t_a4b2a90dc2a097 1-72
+ai-api-server/app/ai-api-server-biz/src/main/java/ps/lylb/ai/api/server/biz/service/StoreBizService.java
+  s_e678de9f4144e6::t_c5a8c131a2339d 1-21
+ai-api-server/app/ai-api-server-biz/src/main/java/ps/lylb/ai/api/server/biz/service/impl/PromotionBizServiceImpl.java
+  s_e678de9f4144e6::t_2f97c7ffab1f12 1-469
+ai-api-server/app/ai-api-server-biz/src/main/java/ps/lylb/ai/api/server/biz/service/impl/StoreBizServiceImpl.java
+  s_e678de9f4144e6::t_609a8b4ad80385 1-34
+ai-api-server/app/ai-api-server-biz/src/main/resources/.gitkeep
+  s_e678de9f4144e6::t_219ffd77cc8db0 1-3
+ai-api-server/app/common/ai-api-server-dal/pom.xml
+  s_e678de9f4144e6::t_abfa8265c6a3d2 1-59
+ai-api-server/app/common/ai-api-server-dal/src/main/java/ps/lylb/ai/api/server/dal/.gitkeep
+  s_e678de9f4144e6::t_31fb2c30c744cf 1-3
+ai-api-server/app/common/ai-api-server-dal/src/main/java/ps/lylb/ai/api/server/dal/mapper/PromotionMapper.java
+  s_e678de9f4144e6::t_e7ec71847ab3fa 1-112
+ai-api-server/app/common/ai-api-server-dal/src/main/java/ps/lylb/ai/api/server/dal/result/BuyGiftItem.java
+  s_e678de9f4144e6::t_f6f520d916dd0b 1-28
+ai-api-server/app/common/ai-api-server-dal/src/main/java/ps/lylb/ai/api/server/dal/result/Product.java
+  s_e678de9f4144e6::t_c07776663af2e6 1-33
+ai-api-server/app/common/ai-api-server-dal/src/main/java/ps/lylb/ai/api/server/dal/result/Promotion.java
+  s_e678de9f4144e6::t_5b583acde1d5e6 1-75
+ai-api-server/app/common/ai-api-server-dal/src/main/java/ps/lylb/ai/api/server/dal/result/PromotionTimeIntervals.java
+  s_e678de9f4144e6::t_7f3ec59a182744 1-31
+ai-api-server/app/common/ai-api-server-dal/src/main/resources/.gitkeep
+  s_e678de9f4144e6::t_cfbf3b4eb31b56 1-3
+ai-api-server/app/common/ai-api-server-dal/src/main/resources/mapper/PromotionMapper.xml
+  s_e678de9f4144e6::t_00cd0d6aa7de5c 1-118
+ai-api-server/app/common/ai-api-server-util/pom.xml
+  s_e678de9f4144e6::t_8ef3a0573427a7 1-66
+ai-api-server/app/common/ai-api-server-util/src/main/java/ps/lylb/ai/api/server/util/.gitkeep
+  s_e678de9f4144e6::t_f4c33a84086ad4 1-3
+ai-api-server/app/common/ai-api-server-util/src/main/java/ps/lylb/ai/api/server/util/Result.java
+  s_e678de9f4144e6::t_a765c81e0fc990 1-34
+ai-api-server/app/common/ai-api-server-util/src/main/resources/.gitkeep
+  s_e678de9f4144e6::t_68624f9124fb8f 1-3
+ai-api-server/app/core/ai-api-server-model/pom.xml
+  s_e678de9f4144e6::t_6018f8fc57da2c 1-35
+ai-api-server/app/core/ai-api-server-model/src/main/java/ps/lylb/ai/api/server/model/.gitkeep
+  s_e678de9f4144e6::t_35d9a6b8e8dc8e 1-3
+ai-api-server/app/core/ai-api-server-model/src/main/java/ps/lylb/ai/api/server/model/BuyGiftModel.java
+  s_e678de9f4144e6::t_1fe640c5c63ead 1-17
+ai-api-server/app/core/ai-api-server-model/src/main/resources/.gitkeep
+  s_e678de9f4144e6::t_bc465258d05603 1-3
+ai-api-server/app/core/ai-api-server-service/pom.xml
+  s_e678de9f4144e6::t_89d0be3b6daacb 1-60
+ai-api-server/app/core/ai-api-server-service/src/main/java/ps/lylb/ai/api/server/service/.gitkeep
+  s_e678de9f4144e6::t_4a9088d5fb1061 1-3
+ai-api-server/app/core/ai-api-server-service/src/main/java/ps/lylb/ai/api/server/service/PromotionService.java
+  s_e678de9f4144e6::t_cb07bae0f79a25 1-14
+ai-api-server/app/core/ai-api-server-service/src/main/resources/.gitkeep
+  s_e678de9f4144e6::t_b572d57a688413 1-3
+ai-api-server/app/service/ai-api-server-facade/pom.xml
+  s_e678de9f4144e6::t_e7e2bb4fd2ed0a 1-36
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/.gitkeep
+  s_e678de9f4144e6::t_49979562d54354 1-3
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/PromotionFacadeApi.java
+  s_e678de9f4144e6::t_b395883cd7edf4 1-74
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/StoreFacadeApi.java
+  s_e678de9f4144e6::t_0cb9e29816b25e 1-29
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/dto/BuyGiftDTO.java
+  s_e678de9f4144e6::t_51bcbbf9f30a31 1-21
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/dto/GetPromotionItemsByItemCodeDTO.java
+  s_e678de9f4144e6::t_609324667c957d 1-38
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/dto/GetPromotionItemsByPromotionIdsDTO.java
+  s_e678de9f4144e6::t_7fb3610efd2eb0 1-38
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/dto/GetPromotionItemsDTO.java
+  s_e678de9f4144e6::t_9a3f6326c21cd7 1-38
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/dto/GetPromotionNamesDTO.java
+  s_e678de9f4144e6::t_17aaef5b77b218 1-24
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/dto/GetPromotionTimeIntervalsByPromotionIdsDTO.java
+  s_e678de9f4144e6::t_ee8bfd0e49c7c3 1-29
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/dto/GetStoreListByCodesDTO.java
+  s_e678de9f4144e6::t_9c0d9b7ae1274c 1-25
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/vo/BuyGiftVO.java
+  s_e678de9f4144e6::t_72e85c7ab83108 1-25
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/vo/GetPromotionItemsVO.java
+  s_e678de9f4144e6::t_0694b7889bbf44 1-23
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/vo/GetPromotionNamesVO.java
+  s_e678de9f4144e6::t_2bf20817b3b59e 1-24
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/vo/GetPromotionTimeIntervalsVO.java
+  s_e678de9f4144e6::t_5f35b243d81304 1-23
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/vo/GetStoreListByCodesVO.java
+  s_e678de9f4144e6::t_a9c5a24d268bdd 1-27
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/vo/PromotionItemVO.java
+  s_e678de9f4144e6::t_6f235635cd0a1e 1-33
+ai-api-server/app/service/ai-api-server-facade/src/main/java/ps/lylb/ai/api/server/facade/vo/PromotionTimeIntervalVO.java
+  s_e678de9f4144e6::t_625a9f013391d7 1-32
+ai-api-server/app/service/ai-api-server-facade/src/main/resources/.gitkeep
+  s_e678de9f4144e6::t_a19ac88c01f75f 1-3
+ai-api-server/app/service/ai-api-server-integration/pom.xml
+  s_e678de9f4144e6::t_4dd212344fa7e8 1-66
+ai-api-server/app/service/ai-api-server-integration/src/main/java/ps/lylb/ai/api/server/integration/.gitkeep
+  s_e678de9f4144e6::t_6c9644f7d8eaa4 1-3
+ai-api-server/app/service/ai-api-server-integration/src/main/java/ps/lylb/ai/api/server/integration/partner/PartnerOpenapiClient.java
+  s_e678de9f4144e6::t_8691f1bbea013f 1-96
+ai-api-server/app/service/ai-api-server-integration/src/main/java/ps/lylb/ai/api/server/integration/partner/PartnerProperties.java
+  s_e678de9f4144e6::t_86ac834cb42154 1-38
+ai-api-server/app/service/ai-api-server-integration/src/main/java/ps/lylb/ai/api/server/integration/partner/PartnerSignUtil.java
+  s_e678de9f4144e6::t_189cf8c13e40be 1-82
+ai-api-server/app/service/ai-api-server-integration/src/main/java/ps/lylb/ai/api/server/integration/partner/PartnerTokenService.java
+  s_e678de9f4144e6::t_ad9921974761e5 1-167
+ai-api-server/app/service/ai-api-server-integration/src/main/resources/.gitkeep
+  s_e678de9f4144e6::t_ca0a8ad0cbe0b1 1-3
+ai-api-server/app/service/ai-api-server-integration/src/test/java/ps/lylb/ai/api/server/integration/partner/PartnerOpenapiClientLiveTest.java
+  s_e678de9f4144e6::t_0cc4efb9516702 1-71
+ai-api-server/app/service/ai-api-server-integration/src/test/java/ps/lylb/ai/api/server/integration/partner/PartnerSignUtilTest.java
+  s_e678de9f4144e6::t_09d7f13400923f 1-52
+ai-api-server/pom.xml
+  s_e678de9f4144e6::t_c1a3016aa704f3 1-254
+ai-gateway/.gitignore
+  s_e678de9f4144e6::t_9ecfa79746c368 1-16
+ai-gateway/.map/L0-OVERVIEW.md
+  s_e678de9f4144e6::t_ed397a5b3ae203 1-107
+ai-gateway/.map/L1-ENTRY.md
+  s_e678de9f4144e6::t_9c595692656bbc 1-32
+ai-gateway/.map/L2-DOMAIN-APIKEY.md
+  s_e678de9f4144e6::t_dfc396ec2d97b0 1-43
+ai-gateway/.map/L3-INFRASTRUCTURE.md
+  s_e678de9f4144e6::t_6ef80dd848daa0 1-54
+ai-gateway/.map/MAP_UPDATE_GUIDE.md
+  s_e678de9f4144e6::t_b4cd6f6284d654 1-31
+ai-gateway/CLAUDE.md
+  s_e678de9f4144e6::t_164cb2259e0027 1-15
+ai-gateway/Dockerfile
+  s_e678de9f4144e6::t_76ea4b3b48042a 1-14
+ai-gateway/deploy/deploy.yaml
+  s_e678de9f4144e6::t_b74d5aa00eb653 1-24
+ai-gateway/dockerfiles/Dockerfile
+  s_e678de9f4144e6::t_f9e6e62c8a3d14 1-38
+ai-gateway/pom.xml
+  s_e678de9f4144e6::t_be0651dd2e6c91 1-200
+ai-gateway/src/main/java/ps/lylb/ai/gateway/AiGatewayApplication.java
+  s_e678de9f4144e6::t_0dee9e2cb8e7c0 1-26
+ai-gateway/src/main/java/ps/lylb/ai/gateway/config/CaffeineCacheConfig.java
+  s_e678de9f4144e6::t_29b0c88c608d11 1-25
+ai-gateway/src/main/java/ps/lylb/ai/gateway/config/GatewayContext.java
+  s_e678de9f4144e6::t_98d037249098ce 1-35
+ai-gateway/src/main/java/ps/lylb/ai/gateway/config/RedisConfig.java
+  s_e678de9f4144e6::t_f3c15b6b1e408c 1-41
+ai-gateway/src/main/java/ps/lylb/ai/gateway/config/filter/ApiRateLimiterFilter.java
+  s_e678de9f4144e6::t_adfa45f1dad63f 1-120
+ai-gateway/src/main/java/ps/lylb/ai/gateway/config/filter/ApiWebFilter.java
+  s_e678de9f4144e6::t_2c7a443ba3261e 1-106
+ai-gateway/src/main/java/ps/lylb/ai/gateway/config/filter/RequestLogFilter.java
+  s_e678de9f4144e6::t_f2253e4d0c14b5 1-93
+ai-gateway/src/main/java/ps/lylb/ai/gateway/controller/ApiKeyConfigController.java
+  s_e678de9f4144e6::t_c5a64cb72c0760 1-60
+ai-gateway/src/main/java/ps/lylb/ai/gateway/error/GlobalErrorHandler.java
+  s_e678de9f4144e6::t_bde6df1e54b387 1-78
+ai-gateway/src/main/java/ps/lylb/ai/gateway/model/Result.java
+  s_e678de9f4144e6::t_7d9a6fba93cf3d 1-26
+ai-gateway/src/main/java/ps/lylb/ai/gateway/model/entity/ApiKeyConfig.java
+  s_e678de9f4144e6::t_882bcc0dab4160 1-43
+ai-gateway/src/main/java/ps/lylb/ai/gateway/model/request/ApiKeyCreateRequest.java
+  s_e678de9f4144e6::t_2c091a2d542024 1-22
+ai-gateway/src/main/java/ps/lylb/ai/gateway/model/request/ApiKeyPageQueryRequest.java
+  s_e678de9f4144e6::t_c73eb151eb33e5 1-19
+ai-gateway/src/main/java/ps/lylb/ai/gateway/model/request/ApiKeyUpdateRequest.java
+  s_e678de9f4144e6::t_7b6f746c4ab70b 1-25
+ai-gateway/src/main/java/ps/lylb/ai/gateway/model/response/ApiKeyConfigResponse.java
+  s_e678de9f4144e6::t_40b28c5be8d49b 1-40
+ai-gateway/src/main/java/ps/lylb/ai/gateway/model/response/GatewayPageResponse.java
+  s_e678de9f4144e6::t_aad3b6d35b0f2a 1-23
+ai-gateway/src/main/java/ps/lylb/ai/gateway/repository/ApiKeyConfigRepository.java
+  s_e678de9f4144e6::t_5e1c483648d863 1-44
+ai-gateway/src/main/java/ps/lylb/ai/gateway/service/ApiKeyConfigService.java
+  s_e678de9f4144e6::t_5f730a5a4694f2 1-220
+ai-gateway/src/main/java/ps/lylb/ai/gateway/service/ApiKeyService.java
+  s_e678de9f4144e6::t_0786b1c7f53185 1-79
+ai-gateway/src/main/resources/config/application-gateway.yml
+  s_e678de9f4144e6::t_f6d1196ca4bf54 1-28
+ai-gateway/src/main/resources/config/application-prod.yml
+  s_e678de9f4144e6::t_3a9be7152ac52a 1-38
+ai-gateway/src/main/resources/config/application-testnew.yml
+  s_e678de9f4144e6::t_e2b840496bdaef 1-38
+ai-gateway/src/main/resources/config/application.yml
+  s_e678de9f4144e6::t_2a61c8b08acaa5 1-60
+ai-gateway/src/main/resources/scripts/rate_limiter.lua
+  s_e678de9f4144e6::t_4d8f8967ed9a11 1-49
+ai-gateway/src/main/resources/sql/api_key_config.sql
+  s_e678de9f4144e6::t_c9da92bdc41841 1-16
+ai-guide-nlp/README.md
+  s_e678de9f4144e6::t_5cca31baf933b9 1-40
+ai-guide-nlp/app/config.py
+  s_e678de9f4144e6::t_47e945fd1b8677 1-28
+ai-guide-nlp/app/main.py
+  s_e678de9f4144e6::t_fd92da643cb2e1 1-111
+ai-guide-nlp/app/models.py
+  s_e678de9f4144e6::t_c1e5b56221dd8b 1-111
+ai-guide-nlp/requirements.txt
+  s_e678de9f4144e6::t_3e6378663f38ae 1-6
+ai-guide-nlp/scripts/benchmark_milvus.py
+  s_e678de9f4144e6::t_4a1257ad20e5b1 1-177
+ai-guide-nlp/scripts/benchmark_real_recall.py
+  s_e678de9f4144e6::t_153364e518e320 1-198
+ai-guide-nlp/scripts/ingest_100k.py
+  s_e678de9f4144e6::t_dc493855d12bc7 1-288
+ai-guide-nlp/scripts/init_milvus.py
+  s_e678de9f4144e6::t_603abfc7206dc6 1-193
+ai-guide-nlp/scripts/run_capacity_check.sh
+  s_e678de9f4144e6::t_c5439b81ad3a8b 1-63
+ai-guide-nlp/scripts/run_recall_retest.sh
+  s_e678de9f4144e6::t_fde16a96915b8b 1-24
+ai-guide-nlp/scripts/verify_search_quality.py
+  s_e678de9f4144e6::t_5f005f12c6c170 1-168
+ai-guide-server/Dockerfile
+  s_e678de9f4144e6::t_e5e9554221ae4b 1-10
+ai-guide-server/README.md
+  s_e678de9f4144e6::t_cf1340025adda7 1-79
+ai-guide-server/ai-guide-server-web/pom.xml
+  s_e678de9f4144e6::t_75223c2cae4496 1-127
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/AiGuideServerWebApplication.java
+  s_e678de9f4144e6::t_8d99acba552f54 1-30
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/config/FilterConfig.java
+  s_e678de9f4144e6::t_4a6963931ba119 1-29
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/config/MybatisPlusConfig.java
+  s_e678de9f4144e6::t_2bbbe113acf65b 1-18
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/config/RestTemplateConfig.java
+  s_e678de9f4144e6::t_8a826f4c3284fa 1-47
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/config/YamlConfig.java
+  s_e678de9f4144e6::t_e4e8c4661412f3 1-17
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/ChatController.java
+  s_e678de9f4144e6::t_dd4fa054183a9a 1-53
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/DegradeTemplateController.java
+  s_e678de9f4144e6::t_62f2a0b0f6f978 1-58
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/DslLintController.java
+  s_e678de9f4144e6::t_d56e5a4ea8dd3d 1-31
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/EvalCollectorController.java
+  s_e678de9f4144e6::t_d43deeb1f66a47 1-88
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/EvalController.java
+  s_e678de9f4144e6::t_a13c75c9939af2 1-79
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/FactController.java
+  s_e678de9f4144e6::t_302bd61d2829aa 1-32
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/FaqController.java
+  s_e678de9f4144e6::t_1f306a54e84178 1-58
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/FeedbackController.java
+  s_e678de9f4144e6::t_ec286fe4c1a909 1-40
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/IntentConfigController.java
+  s_e678de9f4144e6::t_e2c80a65d4ee6f 1-58
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/OpsController.java
+  s_e678de9f4144e6::t_555393a08ff129 1-39
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/RouteRuleController.java
+  s_e678de9f4144e6::t_2525f1826da859 1-58
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/controller/SensitiveWordController.java
+  s_e678de9f4144e6::t_5176363e461859 1-73
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/exception/GlobalExceptionHandler.java
+  s_e678de9f4144e6::t_59d846c096eb22 1-44
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/filter/TraceContextFilter.java
+  s_e678de9f4144e6::t_a2678eedc3759a 1-51
+ai-guide-server/ai-guide-server-web/src/main/java/ps/lylb/ai/guide/web/log/RequestLogAop.java
+  s_e678de9f4144e6::t_053dba9878f913 1-71
+ai-guide-server/ai-guide-server-web/src/main/resources/config/application-local.yml
+  s_e678de9f4144e6::t_6ec66022a02828 1-102
+ai-guide-server/ai-guide-server-web/src/main/resources/config/application-prod.yml
+  s_e678de9f4144e6::t_8ffd50a1e6889a 1-71
+ai-guide-server/ai-guide-server-web/src/main/resources/config/application-testnew.yml
+  s_e678de9f4144e6::t_94fc6cc0b1e8df 1-83
+ai-guide-server/ai-guide-server-web/src/main/resources/config/application.yml
+  s_e678de9f4144e6::t_29bead67e08f9c 1-98
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/biz/chat/ChatBizTest.java
+  s_e678de9f4144e6::t_9e89594f2bf9ab 1-279
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/biz/degrade/DegradeManagerTest.java
+  s_e678de9f4144e6::t_68e7be77526fb4 1-51
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/biz/governor/OutputGovernorTest.java
+  s_e678de9f4144e6::t_7cc5f354d0b050 1-105
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/biz/grade/RequestGraderTest.java
+  s_e678de9f4144e6::t_4f0b035473a9c4 1-97
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/biz/idempotent/IdempotentServiceTest.java
+  s_e678de9f4144e6::t_f7a7d54e826f36 1-80
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/integration/mock/MockFactDataHolderTest.java
+  s_e678de9f4144e6::t_686a1f3bd7ff06 1-65
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/service/dslint/DslLintServiceTest.java
+  s_e678de9f4144e6::t_b8a581c665a1da 1-91
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/service/generate/TemplateAnswerRendererTest.java
+  s_e678de9f4144e6::t_2b518b1e8fcd75 1-63
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/service/intent/IntentServiceImplTest.java
+  s_e678de9f4144e6::t_6424f8b7920e7e 1-91
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/service/intent/QueryRewriteServiceTest.java
+  s_e678de9f4144e6::t_e6fdb5c4140c58 1-59
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/service/intent/SlotExtractorTest.java
+  s_e678de9f4144e6::t_4c0af4e4a53c35 1-72
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/service/retrieve/BusinessRerankerTest.java
+  s_e678de9f4144e6::t_87a7c978ba361c 1-92
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/service/retrieve/RrfFusionTest.java
+  s_e678de9f4144e6::t_a51aed1e649fd0 1-103
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/service/verify/FactsCacheServiceTest.java
+  s_e678de9f4144e6::t_c0e7e77ba31d40 1-127
+ai-guide-server/ai-guide-server-web/src/test/java/ps/lylb/ai/guide/service/verify/FactsVerifyServiceImplTest.java
+  s_e678de9f4144e6::t_2b0596c4fd41de 1-212
+ai-guide-server/app/ai-guide-server-biz/pom.xml
+  s_e678de9f4144e6::t_3f61e88027ecad 1-48
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/chat/ChatBiz.java
+  s_e678de9f4144e6::t_b8483e3f0774c4 1-747
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/chat/ChatContext.java
+  s_e678de9f4144e6::t_d2c041877e2e25 1-82
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/chat/GenerateBiz.java
+  s_e678de9f4144e6::t_34faf0507247d2 1-148
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/config/RuleCacheManager.java
+  s_e678de9f4144e6::t_4d35fb1e099a86 1-129
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/degrade/DegradeManager.java
+  s_e678de9f4144e6::t_0f0d9e5a5f0d9e 1-43
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/eval/DatasetSyncService.java
+  s_e678de9f4144e6::t_d8a842a6b7d3fc 1-145
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/eval/EvalCollectorService.java
+  s_e678de9f4144e6::t_e1075801cac0b3 1-290
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/eval/EvalGateService.java
+  s_e678de9f4144e6::t_25ba4e29465b9c 1-172
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/eval/EvalRunnerService.java
+  s_e678de9f4144e6::t_a1d1d32842887b 1-227
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/eval/TraceLogConsumer.java
+  s_e678de9f4144e6::t_3a099b4e5d31fd 1-39
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/feedback/FeedbackBiz.java
+  s_e678de9f4144e6::t_e33aa22cca1604 1-66
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/governor/NumericExtractor.java
+  s_e678de9f4144e6::t_07761d019cb902 1-46
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/governor/OutputGovernor.java
+  s_e678de9f4144e6::t_b74b8750dda62a 1-164
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/grade/RequestGrader.java
+  s_e678de9f4144e6::t_c1f68f2b168e8e 1-92
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/idempotent/IdempotentService.java
+  s_e678de9f4144e6::t_af70181b1322d8 1-69
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/ratelimit/RateLimitService.java
+  s_e678de9f4144e6::t_0c30a30fa2e2a8 1-76
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/sensitive/SensitiveWordFilter.java
+  s_e678de9f4144e6::t_c9ea4bdaae1511 1-77
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/trace/DeadlineContext.java
+  s_e678de9f4144e6::t_0cf02848cba28b 1-39
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/trace/StageTracer.java
+  s_e678de9f4144e6::t_dfd3e598388d6e 1-94
+ai-guide-server/app/ai-guide-server-biz/src/main/java/ps/lylb/ai/guide/biz/trace/TraceContext.java
+  s_e678de9f4144e6::t_4626372aece9af 1-45
+ai-guide-server/app/common/ai-guide-server-dal/pom.xml
+  s_e678de9f4144e6::t_63925ea58774d8 1-40
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/ChatSessionDO.java
+  s_e678de9f4144e6::t_116de7d766bb5c 1-67
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/DegradeTemplateDO.java
+  s_e678de9f4144e6::t_d69d23b6a0eca5 1-51
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/EvalCandidateDO.java
+  s_e678de9f4144e6::t_5a7229f310adb7 1-60
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/EvalCaseDO.java
+  s_e678de9f4144e6::t_c9e6bf148fb77b 1-61
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/EvalResultDO.java
+  s_e678de9f4144e6::t_f3431213533094 1-52
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/FaqCacheDO.java
+  s_e678de9f4144e6::t_6b4c1b966a6cd1 1-61
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/FeedbackDO.java
+  s_e678de9f4144e6::t_f76629418d8689 1-48
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/IntentConfigDO.java
+  s_e678de9f4144e6::t_80499ecf6d7b08 1-59
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/MessageFactDO.java
+  s_e678de9f4144e6::t_99ce1040cd3500 1-93
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/RouteRuleDO.java
+  s_e678de9f4144e6::t_2be248a6972eb1 1-51
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/SensitiveWordDO.java
+  s_e678de9f4144e6::t_635f4b193b1d3a 1-39
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/dataobject/TraceLogDO.java
+  s_e678de9f4144e6::t_3f10139d31f849 1-59
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/ChatSessionMapper.java
+  s_e678de9f4144e6::t_259c37f1cb0007 1-9
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/DegradeTemplateMapper.java
+  s_e678de9f4144e6::t_8b090fa4df788b 1-26
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/EvalCandidateMapper.java
+  s_e678de9f4144e6::t_44823fd05d65d2 1-9
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/EvalCaseMapper.java
+  s_e678de9f4144e6::t_8ad57d5465abcb 1-9
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/EvalResultMapper.java
+  s_e678de9f4144e6::t_a293a634560297 1-9
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/FaqCacheMapper.java
+  s_e678de9f4144e6::t_99be546ce7ab51 1-37
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/FeedbackMapper.java
+  s_e678de9f4144e6::t_9dabe74887f529 1-9
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/IntentConfigMapper.java
+  s_e678de9f4144e6::t_e2b74b82e0d57c 1-26
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/MessageFactMapper.java
+  s_e678de9f4144e6::t_4aa0169333c297 1-17
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/RouteRuleMapper.java
+  s_e678de9f4144e6::t_7f22c69eed3f6a 1-26
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/SensitiveWordMapper.java
+  s_e678de9f4144e6::t_dffb7150d1cdaa 1-16
+ai-guide-server/app/common/ai-guide-server-dal/src/main/java/ps/lylb/ai/guide/dal/mapper/TraceLogMapper.java
+  s_e678de9f4144e6::t_eef5258fbc953a 1-20
+ai-guide-server/app/common/ai-guide-server-dal/src/main/resources/mapper/DegradeTemplateMapper.xml
+  s_e678de9f4144e6::t_521b58cda633b5 1-28
+ai-guide-server/app/common/ai-guide-server-dal/src/main/resources/mapper/FaqCacheMapper.xml
+  s_e678de9f4144e6::t_26b99c528e6977 1-46
+ai-guide-server/app/common/ai-guide-server-dal/src/main/resources/mapper/IntentConfigMapper.xml
+  s_e678de9f4144e6::t_1bebbcaf1308aa 1-29
+ai-guide-server/app/common/ai-guide-server-dal/src/main/resources/mapper/MessageFactMapper.xml
+  s_e678de9f4144e6::t_fe1069c9462ba0 1-46
+ai-guide-server/app/common/ai-guide-server-dal/src/main/resources/mapper/RouteRuleMapper.xml
+  s_e678de9f4144e6::t_a1f25be5ced381 1-29
+ai-guide-server/app/common/ai-guide-server-dal/src/main/resources/mapper/SensitiveWordMapper.xml
+  s_e678de9f4144e6::t_1cb839c722b4ad 1-12
+ai-guide-server/app/common/ai-guide-server-dal/src/main/resources/mapper/TraceLogMapper.xml
+  s_e678de9f4144e6::t_3839a84c46495c 1-22
+ai-guide-server/app/common/ai-guide-server-util/pom.xml
+  s_e678de9f4144e6::t_4db5caccfacbe7 1-43
+ai-guide-server/app/common/ai-guide-server-util/src/main/java/ps/lylb/ai/guide/util/BeanHelper.java
+  s_e678de9f4144e6::t_aa4028bdb4a92e 1-40
+ai-guide-server/app/common/ai-guide-server-util/src/main/java/ps/lylb/ai/guide/util/BusinessException.java
+  s_e678de9f4144e6::t_f787d959f1bde5 1-22
+ai-guide-server/app/common/ai-guide-server-util/src/main/java/ps/lylb/ai/guide/util/DateUtil.java
+  s_e678de9f4144e6::t_dcfbc60d851fd7 1-22
+ai-guide-server/app/common/ai-guide-server-util/src/main/java/ps/lylb/ai/guide/util/DigestUtil.java
+  s_e678de9f4144e6::t_4efee3ce889a05 1-18
+ai-guide-server/app/common/ai-guide-server-util/src/main/java/ps/lylb/ai/guide/util/JsonUtil.java
+  s_e678de9f4144e6::t_714d80235f1c11 1-59
+ai-guide-server/app/common/ai-guide-server-util/src/main/java/ps/lylb/ai/guide/util/PageResponse.java
+  s_e678de9f4144e6::t_5ead548081a829 1-25
+ai-guide-server/app/common/ai-guide-server-util/src/main/java/ps/lylb/ai/guide/util/Result.java
+  s_e678de9f4144e6::t_b9d00ea0ae6cb5 1-44
+ai-guide-server/app/core/ai-guide-server-model/pom.xml
+  s_e678de9f4144e6::t_d6c7d5b0777a85 1-35
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/BaseDO.java
+  s_e678de9f4144e6::t_1debdc02350a5f 1-22
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/BasePageRequest.java
+  s_e678de9f4144e6::t_294e0c83faed83 1-28
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/constants/ErrorCodes.java
+  s_e678de9f4144e6::t_b3964c5ccc1fee 1-22
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/constants/RedisKeyConstants.java
+  s_e678de9f4144e6::t_5560e7a0ada2c7 1-40
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/constants/StageConstants.java
+  s_e678de9f4144e6::t_5a71363a54f7b3 1-17
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/dto/EvalCaseDTO.java
+  s_e678de9f4144e6::t_5bcab1815e885b 1-20
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/dto/TraceSpanDTO.java
+  s_e678de9f4144e6::t_2fe0939a8d7843 1-33
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/enums/DegradeLevelEnum.java
+  s_e678de9f4144e6::t_ce6c2348f112b6 1-50
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/enums/ExcludeReasonEnum.java
+  s_e678de9f4144e6::t_c9090f054bb6f0 1-29
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/enums/FactStatusEnum.java
+  s_e678de9f4144e6::t_9c16ed219ffd78 1-31
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/enums/GradeEnum.java
+  s_e678de9f4144e6::t_aaf94c21703807 1-42
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/enums/IntentEnum.java
+  s_e678de9f4144e6::t_df36bf25cf5990 1-55
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/enums/ReplyTypeEnum.java
+  s_e678de9f4144e6::t_c0e103acbf3b02 1-30
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/enums/RouteMatchTypeEnum.java
+  s_e678de9f4144e6::t_8e7d8de2706108 1-30
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/enums/SourceTypeEnum.java
+  s_e678de9f4144e6::t_aa113ba74ea4b9 1-39
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/enums/TemplateSceneEnum.java
+  s_e678de9f4144e6::t_5d217f0de9baaf 1-40
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/facts/ExcludedItem.java
+  s_e678de9f4144e6::t_ba80784f56a96d 1-30
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/facts/FactItem.java
+  s_e678de9f4144e6::t_de28a235ea7c0d 1-36
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/facts/FactsPackage.java
+  s_e678de9f4144e6::t_ed25fbf2b6132b 1-52
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/grade/GradeResult.java
+  s_e678de9f4144e6::t_6df2509caf8a3c 1-23
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/intent/IntentResult.java
+  s_e678de9f4144e6::t_1a5966c12aced5 1-29
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/intent/SlotResult.java
+  s_e678de9f4144e6::t_56f0e34d96b932 1-49
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/ChatRequest.java
+  s_e678de9f4144e6::t_24f2d502b6e88e 1-59
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/VerifyRequest.java
+  s_e678de9f4144e6::t_5b0b1592cf1dff 1-35
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/DegradeTemplateCreateRequest.java
+  s_e678de9f4144e6::t_94fe640bf2379b 1-40
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/DegradeTemplatePageRequest.java
+  s_e678de9f4144e6::t_0a68bba442c4ed 1-21
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/DegradeTemplateUpdateRequest.java
+  s_e678de9f4144e6::t_64d3c402d0ccdb 1-30
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/DslLintRequest.java
+  s_e678de9f4144e6::t_d2c9822d118829 1-19
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/FaqCreateRequest.java
+  s_e678de9f4144e6::t_ca8d1cd3ac2f13 1-33
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/FaqPageRequest.java
+  s_e678de9f4144e6::t_3116bbf29c8400 1-22
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/FaqUpdateRequest.java
+  s_e678de9f4144e6::t_151ff974c16886 1-28
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/IntentConfigCreateRequest.java
+  s_e678de9f4144e6::t_86cefa2fc738fa 1-43
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/IntentConfigPageRequest.java
+  s_e678de9f4144e6::t_50deb3cf9069b4 1-24
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/IntentConfigUpdateRequest.java
+  s_e678de9f4144e6::t_da84d547651cfd 1-34
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/RouteRuleCreateRequest.java
+  s_e678de9f4144e6::t_94747f08f0d109 1-39
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/RouteRulePageRequest.java
+  s_e678de9f4144e6::t_cb80808a4782fd 1-21
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/RouteRuleUpdateRequest.java
+  s_e678de9f4144e6::t_f32fd689c7a1bb 1-32
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/SensitiveWordCreateRequest.java
+  s_e678de9f4144e6::t_aecfd4b4c6e37e 1-29
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/SensitiveWordPageRequest.java
+  s_e678de9f4144e6::t_ebcf5d10e3e83d 1-22
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/request/admin/SensitiveWordUpdateRequest.java
+  s_e678de9f4144e6::t_3495422b36e3f5 1-26
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/response/ChatResponse.java
+  s_e678de9f4144e6::t_ccea4d122c5f9a 1-63
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/response/DegradeTemplateVO.java
+  s_e678de9f4144e6::t_cf5db14cbce1bd 1-25
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/response/DslLintResponse.java
+  s_e678de9f4144e6::t_e12b9a8424d626 1-34
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/response/FactItemVO.java
+  s_e678de9f4144e6::t_a91ea8c2869ebc 1-37
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/response/FaqVO.java
+  s_e678de9f4144e6::t_796398035e81ed 1-25
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/response/IntentConfigVO.java
+  s_e678de9f4144e6::t_5c19e941555ae9 1-27
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/response/RouteRuleVO.java
+  s_e678de9f4144e6::t_e907c5b718e420 1-25
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/response/SensitiveWordVO.java
+  s_e678de9f4144e6::t_fa02645c81e7ff 1-22
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/response/StageCostVO.java
+  s_e678de9f4144e6::t_5474c692b23cca 1-59
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/response/VerifyResponse.java
+  s_e678de9f4144e6::t_c0837f470fe138 1-34
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/retrieve/Candidate.java
+  s_e678de9f4144e6::t_dd36ec92b394fb 1-34
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/retrieve/RetrievalQuery.java
+  s_e678de9f4144e6::t_5c169dfed67ef9 1-39
+ai-guide-server/app/core/ai-guide-server-model/src/main/java/ps/lylb/ai/guide/model/session/SessionContext.java
+  s_e678de9f4144e6::t_9d2f26f1ce379d 1-53
+ai-guide-server/app/core/ai-guide-server-service/pom.xml
+  s_e678de9f4144e6::t_18b8f67946c3e9 1-51
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/audit/FactAuditService.java
+  s_e678de9f4144e6::t_b6d1277a99b9c5 1-117
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/audit/impl/FactAuditServiceImpl.java
+  s_e678de9f4144e6::t_7fc2b1ae693326 1-110
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/configcrud/DegradeTemplateService.java
+  s_e678de9f4144e6::t_81c4e59b18056a 1-30
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/configcrud/IntentConfigService.java
+  s_e678de9f4144e6::t_7f6267b2b3eebe 1-30
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/configcrud/RouteRuleService.java
+  s_e678de9f4144e6::t_5b142d38223d64 1-30
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/configcrud/impl/DegradeTemplateServiceImpl.java
+  s_e678de9f4144e6::t_3bca1c1f12cd6c 1-127
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/configcrud/impl/IntentConfigServiceImpl.java
+  s_e678de9f4144e6::t_7c38b928e3c485 1-117
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/configcrud/impl/RouteRuleServiceImpl.java
+  s_e678de9f4144e6::t_d4cb947c38db04 1-129
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/dslint/DslLintService.java
+  s_e678de9f4144e6::t_2c2ae8b7dca2ca 1-14
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/dslint/impl/DslLintServiceImpl.java
+  s_e678de9f4144e6::t_b259cfd06dd0c7 1-132
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/faq/FaqService.java
+  s_e678de9f4144e6::t_7bc9fd73551e6a 1-43
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/faq/impl/FaqServiceImpl.java
+  s_e678de9f4144e6::t_cb5559fb0ed398 1-268
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/generate/TemplateAnswerRenderer.java
+  s_e678de9f4144e6::t_0f2194317c6877 1-25
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/generate/impl/TemplateAnswerRendererImpl.java
+  s_e678de9f4144e6::t_e06902d0852326 1-115
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/intent/IntentService.java
+  s_e678de9f4144e6::t_762b0650a6d54f 1-22
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/intent/QueryRewriteService.java
+  s_e678de9f4144e6::t_5a7fb2ee26f2a6 1-24
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/intent/SlotExtractor.java
+  s_e678de9f4144e6::t_0e0b0717d183a5 1-19
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/intent/impl/IntentServiceImpl.java
+  s_e678de9f4144e6::t_ef0dd4cb9ada1d 1-183
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/intent/impl/QueryRewriteServiceImpl.java
+  s_e678de9f4144e6::t_9a21bb1e4fddba 1-149
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/intent/impl/SlotExtractorImpl.java
+  s_e678de9f4144e6::t_822c6dfb659fe6 1-113
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/retrieve/BusinessReranker.java
+  s_e678de9f4144e6::t_5341a407747588 1-24
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/retrieve/RetrievalService.java
+  s_e678de9f4144e6::t_5430842ecebbcd 1-32
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/retrieve/impl/BusinessRerankerImpl.java
+  s_e678de9f4144e6::t_0de273f88c2a90 1-77
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/retrieve/impl/RetrievalServiceImpl.java
+  s_e678de9f4144e6::t_f806f1b3864586 1-135
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/sensitive/SensitiveWordService.java
+  s_e678de9f4144e6::t_24171f6280f20b 1-30
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/sensitive/impl/SensitiveWordServiceImpl.java
+  s_e678de9f4144e6::t_4248731a487e4a 1-111
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/session/SessionService.java
+  s_e678de9f4144e6::t_63a2545c7a30c0 1-20
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/session/impl/SessionServiceImpl.java
+  s_e678de9f4144e6::t_273730d2df9848 1-136
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/trace/TraceLogService.java
+  s_e678de9f4144e6::t_545bd12d19975b 1-113
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/verify/FactsCacheService.java
+  s_e678de9f4144e6::t_78d67c476333d9 1-38
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/verify/FactsVerifyService.java
+  s_e678de9f4144e6::t_6fb97bc8b3da12 1-32
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/verify/impl/FactsCacheServiceImpl.java
+  s_e678de9f4144e6::t_e6724d4a77af37 1-211
+ai-guide-server/app/core/ai-guide-server-service/src/main/java/ps/lylb/ai/guide/service/verify/impl/FactsVerifyServiceImpl.java
+  s_e678de9f4144e6::t_206e024c3919d0 1-368
+ai-guide-server/app/service/ai-guide-server-facade/pom.xml
+  s_e678de9f4144e6::t_9ebdff5c9ef73b 1-24
+ai-guide-server/app/service/ai-guide-server-integration/pom.xml
+  s_e678de9f4144e6::t_3177c67c36d2dd 1-74
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/config/ChaosProperties.java
+  s_e678de9f4144e6::t_df8f2a2c20e26c 1-23
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/config/DifyWorkflowProperties.java
+  s_e678de9f4144e6::t_b228a65e5095a3 1-30
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/config/EmbeddingProperties.java
+  s_e678de9f4144e6::t_694bafe43ca724 1-24
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/config/EsProperties.java
+  s_e678de9f4144e6::t_1189a9c6fca3a7 1-25
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/config/FactApiProperties.java
+  s_e678de9f4144e6::t_40629d8f6a7b01 1-26
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/config/GuideMockProperties.java
+  s_e678de9f4144e6::t_3e5e7084339b42 1-46
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/config/MilvusProperties.java
+  s_e678de9f4144e6::t_cc9c0c6ed26215 1-43
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/config/NlpProperties.java
+  s_e678de9f4144e6::t_73c90d110153c9 1-26
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/config/RewriteProperties.java
+  s_e678de9f4144e6::t_d80c1fefea075f 1-35
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/dify/DifyWorkflowClient.java
+  s_e678de9f4144e6::t_30873afc756f0e 1-26
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/dify/DifyWorkflowRequest.java
+  s_e678de9f4144e6::t_469c91e93589ec 1-34
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/dify/DifyWorkflowResponse.java
+  s_e678de9f4144e6::t_fcef26e81aab64 1-26
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/dify/impl/HttpDifyWorkflowClient.java
+  s_e678de9f4144e6::t_a9df366624822d 1-159
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/dify/impl/MockDifyWorkflowClient.java
+  s_e678de9f4144e6::t_0fef59cebe2c80 1-97
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/embedding/EmbeddingClient.java
+  s_e678de9f4144e6::t_134d8bb74225a9 1-17
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/embedding/impl/HttpEmbeddingClient.java
+  s_e678de9f4144e6::t_992e00edeef21d 1-63
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/embedding/impl/MockEmbeddingClient.java
+  s_e678de9f4144e6::t_bcc928bb512bba 1-38
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/es/FaqEsSearcher.java
+  s_e678de9f4144e6::t_3b1a7d09851f13 1-226
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/ActivityFact.java
+  s_e678de9f4144e6::t_38451e4989d00a 1-44
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/ActivityFactClient.java
+  s_e678de9f4144e6::t_d1e70a6fec9e1a 1-18
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/PriceFact.java
+  s_e678de9f4144e6::t_821f2a45b75244 1-25
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/PriceFactClient.java
+  s_e678de9f4144e6::t_babb7e94a99230 1-18
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/ProductFact.java
+  s_e678de9f4144e6::t_f6e929ba626545 1-52
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/ProductFactClient.java
+  s_e678de9f4144e6::t_eb62a03cd03182 1-18
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/StockFact.java
+  s_e678de9f4144e6::t_9f7a6373e5b0e0 1-24
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/StockFactClient.java
+  s_e678de9f4144e6::t_6b08d5353f891b 1-19
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/impl/AbstractHttpFactClient.java
+  s_e678de9f4144e6::t_af5f482ece3c06 1-161
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/impl/HttpActivityFactClient.java
+  s_e678de9f4144e6::t_98e8ae4e71b475 1-28
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/impl/HttpPriceFactClient.java
+  s_e678de9f4144e6::t_8f05e594c7bde9 1-28
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/impl/HttpProductFactClient.java
+  s_e678de9f4144e6::t_02026f71771b0d 1-28
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/impl/HttpStockFactClient.java
+  s_e678de9f4144e6::t_e04bae5ba2e956 1-28
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/impl/MockActivityFactClient.java
+  s_e678de9f4144e6::t_e18c60331b7706 1-49
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/impl/MockPriceFactClient.java
+  s_e678de9f4144e6::t_771ad25d6ca995 1-49
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/impl/MockProductFactClient.java
+  s_e678de9f4144e6::t_977932d62c246b 1-49
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/fact/impl/MockStockFactClient.java
+  s_e678de9f4144e6::t_04b3c37a3bd17a 1-49
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/langfuse/LangfuseClient.java
+  s_e678de9f4144e6::t_10a07cc3e60252 1-271
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/langfuse/LangfuseProperties.java
+  s_e678de9f4144e6::t_da2c0f0a8a07b6 1-33
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/langfuse/LangfuseRestTemplateFactory.java
+  s_e678de9f4144e6::t_400582eb27265b 1-24
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/langfuse/LangfuseTraceReporter.java
+  s_e678de9f4144e6::t_262ad25db03073 1-179
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/mock/MockFactDataHolder.java
+  s_e678de9f4144e6::t_d6ead22ad67435 1-205
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/nlp/NlpIntentClient.java
+  s_e678de9f4144e6::t_3792af6aed8fb6 1-52
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/nlp/NlpIntentRequest.java
+  s_e678de9f4144e6::t_6bf4a017b9b423 1-49
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/nlp/NlpIntentResponse.java
+  s_e678de9f4144e6::t_843c673fb88194 1-42
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/retrieve/CandidateProvider.java
+  s_e678de9f4144e6::t_020a948bcdef77 1-26
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/retrieve/impl/EsCandidateProvider.java
+  s_e678de9f4144e6::t_b50e2d57f2049f 1-159
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/retrieve/impl/MilvusCandidateProvider.java
+  s_e678de9f4144e6::t_2366d93a7f8386 1-210
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/retrieve/impl/MockEsCandidateProvider.java
+  s_e678de9f4144e6::t_d966c2f46a16bd 1-118
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/retrieve/impl/MockMilvusCandidateProvider.java
+  s_e678de9f4144e6::t_cc2bdf51dae856 1-102
+ai-guide-server/app/service/ai-guide-server-integration/src/main/java/ps/lylb/ai/guide/integration/rewrite/LlmRewriteClient.java
+  s_e678de9f4144e6::t_706ec21140af0e 1-95
+ai-guide-server/app/service/ai-guide-server-integration/src/main/resources/mock/mock-products.json
+  s_e678de9f4144e6::t_2b86063c9a175c 1-60
+ai-guide-server/deploy/deploy.yaml
+  s_e678de9f4144e6::t_8d64cdee23e8bc 1-59
+ai-guide-server/deploy/scripts/dataset-seeds/guide-e2e-golden.jsonl
+  s_e678de9f4144e6::t_fdf3d1dc49b5dd 1-32
+ai-guide-server/deploy/scripts/dataset-seeds/guide-intent-regression.jsonl
+  s_e678de9f4144e6::t_1d126e8ec53816 1-88
+ai-guide-server/deploy/scripts/gen_eval_cases.py
+  s_e678de9f4144e6::t_af9c0761f3d539 1-161
+ai-guide-server/deploy/scripts/seed_langfuse_datasets.py
+  s_e678de9f4144e6::t_9677362f0fa54e 1-250
+ai-guide-server/deploy/sql/init.sql
+  s_e678de9f4144e6::t_4eb992eed62ef7 1-335
+ai-guide-server/deploy/sql/upgrade-20261104_eval_langfuse.sql
+  s_e678de9f4144e6::t_5d865eb88f3cbb 1-41
+ai-guide-server/pom.xml
+  s_e678de9f4144e6::t_dbd0165d17331d 1-178
+ai-knowledge-server/.gitignore
+  s_e678de9f4144e6::t_e9cabe73fbb0ac 1-16
+ai-knowledge-server/.map/L0-OVERVIEW.md
+  s_e678de9f4144e6::t_f5bd1872d214a7 1-128
+ai-knowledge-server/.map/L1-ENTRY.md
+  s_e678de9f4144e6::t_89990409a34810 1-37
+ai-knowledge-server/.map/L2-DOMAIN-CONFIG.md
+  s_e678de9f4144e6::t_8a9ccf4cd349d7 1-44
+ai-knowledge-server/.map/L2-DOMAIN-SYNC.md
+  s_e678de9f4144e6::t_e4911d01723d6a 1-79
+ai-knowledge-server/.map/L3-INFRASTRUCTURE.md
+  s_e678de9f4144e6::t_64e8bc91a2ebe9 1-57
+ai-knowledge-server/.map/MAP_UPDATE_GUIDE.md
+  s_e678de9f4144e6::t_19cbe508a49e69 1-31
+ai-knowledge-server/CLAUDE.md
+  s_e678de9f4144e6::t_8a9497138babbd 1-15
+ai-knowledge-server/Dockerfile
+  s_e678de9f4144e6::t_e31ad696db397c 1-14
+ai-knowledge-server/ai-knowledge-server-web/pom.xml
+  s_e678de9f4144e6::t_ad3b2e679457e4 1-152
+ai-knowledge-server/ai-knowledge-server-web/src/main/java/ps/lylb/ai/knowledge/web/AiKnowledgeServerWebApplication.java
+  s_e678de9f4144e6::t_001177b4312bab 1-23
+ai-knowledge-server/ai-knowledge-server-web/src/main/java/ps/lylb/ai/knowledge/web/config/MybatisPlusConfig.java
+  s_e678de9f4144e6::t_2f9d26bd35dd16 1-18
+ai-knowledge-server/ai-knowledge-server-web/src/main/java/ps/lylb/ai/knowledge/web/controller/KnowledgeConfigController.java
+  s_e678de9f4144e6::t_6db89473cb498d 1-56
+ai-knowledge-server/ai-knowledge-server-web/src/main/java/ps/lylb/ai/knowledge/web/controller/MilvusOpsController.java
+  s_e678de9f4144e6::t_e8a94db48a3fa2 1-37
+ai-knowledge-server/ai-knowledge-server-web/src/main/java/ps/lylb/ai/knowledge/web/controller/SyncFailDetailController.java
+  s_e678de9f4144e6::t_735ca9a9a443ab 1-28
+ai-knowledge-server/ai-knowledge-server-web/src/main/java/ps/lylb/ai/knowledge/web/controller/SyncRecordController.java
+  s_e678de9f4144e6::t_fc0872ac8ae81e 1-51
+ai-knowledge-server/ai-knowledge-server-web/src/main/java/ps/lylb/ai/knowledge/web/exception/GlobalExceptionHandler.java
+  s_e678de9f4144e6::t_2a4bb4d85e4fe1 1-44
+ai-knowledge-server/ai-knowledge-server-web/src/main/resources/config/application-prod.yml
+  s_e678de9f4144e6::t_9f072d34c76e60 1-50
+ai-knowledge-server/ai-knowledge-server-web/src/main/resources/config/application-testnew.yml
+  s_e678de9f4144e6::t_666216a90daf09 1-62
+ai-knowledge-server/ai-knowledge-server-web/src/main/resources/config/application.yml
+  s_e678de9f4144e6::t_975fdd1319a2cd 1-75
+ai-knowledge-server/ai-knowledge-server-web/src/test/java/ps/lylb/ai/knowledge/biz/chunk/ChunkSplitterTest.java
+  s_e678de9f4144e6::t_e458292a454d77 1-83
+ai-knowledge-server/ai-knowledge-server-web/src/test/java/ps/lylb/ai/knowledge/biz/chunk/KnowledgeQualityGateTest.java
+  s_e678de9f4144e6::t_80cde486d82ec4 1-44
+ai-knowledge-server/ai-knowledge-server-web/src/test/java/ps/lylb/ai/knowledge/biz/chunk/KoMetadataParserTest.java
+  s_e678de9f4144e6::t_29e199953a76af 1-86
+ai-knowledge-server/app/ai-knowledge-server-biz/pom.xml
+  s_e678de9f4144e6::t_0bc1102ffc2d48 1-61
+ai-knowledge-server/app/ai-knowledge-server-biz/src/main/java/ps/lylb/ai/knowledge/biz/KnowledgeConfigBiz.java
+  s_e678de9f4144e6::t_4a8e5fe37d0a54 1-77
+ai-knowledge-server/app/ai-knowledge-server-biz/src/main/java/ps/lylb/ai/knowledge/biz/KnowledgeSyncBiz.java
+  s_e678de9f4144e6::t_62c043c624d038 1-968
+ai-knowledge-server/app/ai-knowledge-server-biz/src/main/java/ps/lylb/ai/knowledge/biz/SyncFailDetailBiz.java
+  s_e678de9f4144e6::t_e6132cccecc8a7 1-25
+ai-knowledge-server/app/ai-knowledge-server-biz/src/main/java/ps/lylb/ai/knowledge/biz/SyncRecordBiz.java
+  s_e678de9f4144e6::t_6cb74f67cb6e28 1-29
+ai-knowledge-server/app/ai-knowledge-server-biz/src/main/java/ps/lylb/ai/knowledge/biz/chunk/ChunkSplitter.java
+  s_e678de9f4144e6::t_1cec8678c258a0 1-121
+ai-knowledge-server/app/ai-knowledge-server-biz/src/main/java/ps/lylb/ai/knowledge/biz/chunk/KnowledgeQualityGate.java
+  s_e678de9f4144e6::t_8e997446bdf508 1-66
+ai-knowledge-server/app/ai-knowledge-server-biz/src/main/java/ps/lylb/ai/knowledge/biz/chunk/KoMetadataParser.java
+  s_e678de9f4144e6::t_ae2df26e5daca4 1-100
+ai-knowledge-server/app/ai-knowledge-server-biz/src/main/java/ps/lylb/ai/knowledge/biz/chunk/MilvusRepublishService.java
+  s_e678de9f4144e6::t_24b6972de85309 1-131
+ai-knowledge-server/app/ai-knowledge-server-biz/src/main/java/ps/lylb/ai/knowledge/biz/job/KnowledgeDailySyncJob.java
+  s_e678de9f4144e6::t_3c116b6b9795f9 1-35
+ai-knowledge-server/app/common/ai-knowledge-server-dal/pom.xml
+  s_e678de9f4144e6::t_95de867569bc86 1-55
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/dataobject/ChunkMappingDO.java
+  s_e678de9f4144e6::t_ff5aa98e29197a 1-77
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/dataobject/KnowledgeAuditDO.java
+  s_e678de9f4144e6::t_49d16800dd7bf2 1-55
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/dataobject/KnowledgeConfigDO.java
+  s_e678de9f4144e6::t_22269a0525adbc 1-107
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/dataobject/KnowledgeDocumentMappingDO.java
+  s_e678de9f4144e6::t_aa7b7a456d01ad 1-65
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/dataobject/SyncFailDetailDO.java
+  s_e678de9f4144e6::t_40b90e95075ccc 1-43
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/dataobject/SyncRecordDO.java
+  s_e678de9f4144e6::t_a1c5339691f163 1-85
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/mapper/ChunkMappingMapper.java
+  s_e678de9f4144e6::t_58bc6b090deba8 1-22
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/mapper/KnowledgeAuditMapper.java
+  s_e678de9f4144e6::t_236b3decb2a1fd 1-9
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/mapper/KnowledgeConfigMapper.java
+  s_e678de9f4144e6::t_9b46d3c469a846 1-27
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/mapper/KnowledgeDocumentMappingMapper.java
+  s_e678de9f4144e6::t_bfe395aef52957 1-50
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/mapper/SyncFailDetailMapper.java
+  s_e678de9f4144e6::t_7609e5486d6496 1-25
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/java/ps/lylb/ai/knowledge/dal/mapper/SyncRecordMapper.java
+  s_e678de9f4144e6::t_96ea612351a282 1-31
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/resources/mapper/ChunkMappingMapper.xml
+  s_e678de9f4144e6::t_5b727c3043e695 1-23
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/resources/mapper/KnowledgeConfigMapper.xml
+  s_e678de9f4144e6::t_db079aac5f3b69 1-24
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/resources/mapper/KnowledgeDocumentMappingMapper.xml
+  s_e678de9f4144e6::t_c2c245c60b8929 1-30
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/resources/mapper/SyncFailDetailMapper.xml
+  s_e678de9f4144e6::t_c079c97b47ae7a 1-13
+ai-knowledge-server/app/common/ai-knowledge-server-dal/src/main/resources/mapper/SyncRecordMapper.xml
+  s_e678de9f4144e6::t_6cacafab5307d4 1-26
+ai-knowledge-server/app/common/ai-knowledge-server-util/pom.xml
+  s_e678de9f4144e6::t_d61d0c40c77d6b 1-55
+ai-knowledge-server/app/common/ai-knowledge-server-util/src/main/java/ps/lylb/ai/knowledge/util/BeanHelper.java
+  s_e678de9f4144e6::t_192b27c30d9cfe 1-40
+ai-knowledge-server/app/common/ai-knowledge-server-util/src/main/java/ps/lylb/ai/knowledge/util/BusinessException.java
+  s_e678de9f4144e6::t_450490aee7290b 1-22
+ai-knowledge-server/app/common/ai-knowledge-server-util/src/main/java/ps/lylb/ai/knowledge/util/PageResponse.java
+  s_e678de9f4144e6::t_bf7f2989a46721 1-25
+ai-knowledge-server/app/common/ai-knowledge-server-util/src/main/java/ps/lylb/ai/knowledge/util/Result.java
+  s_e678de9f4144e6::t_9d62b137bafea1 1-44
+ai-knowledge-server/app/common/ai-knowledge-server-util/src/main/java/ps/lylb/ai/knowledge/util/SqlValidator.java
+  s_e678de9f4144e6::t_99eb876ff86814 1-47
+ai-knowledge-server/app/core/ai-knowledge-server-model/pom.xml
+  s_e678de9f4144e6::t_3ee7c846785c95 1-29
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/BaseDO.java
+  s_e678de9f4144e6::t_2217b36b4c7f6b 1-22
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/BasePageRequest.java
+  s_e678de9f4144e6::t_ca8880d207adfc 1-28
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/dto/ChunkDraft.java
+  s_e678de9f4144e6::t_1613bc59c047ce 1-55
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/dto/ChunkMappingDTO.java
+  s_e678de9f4144e6::t_769e38cf9f8943 1-27
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/dto/DocumentMappingDTO.java
+  s_e678de9f4144e6::t_d8ce518e1f04a3 1-24
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/dto/KoMetadata.java
+  s_e678de9f4144e6::t_9cd5cd64375af6 1-40
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/dto/SyncResult.java
+  s_e678de9f4144e6::t_739c8ad6b3576d 1-70
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/enums/ChunkMode.java
+  s_e678de9f4144e6::t_efb0f862e4eebf 1-14
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/enums/IndexingTechnique.java
+  s_e678de9f4144e6::t_34127bd2e0ae27 1-14
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/enums/RetrievalMethod.java
+  s_e678de9f4144e6::t_30c69f0b4207e9 1-18
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/enums/SyncStatus.java
+  s_e678de9f4144e6::t_0b0a719dee6dd6 1-27
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/request/KnowledgeConfigCreateRequest.java
+  s_e678de9f4144e6::t_2c6cb3e24a0d82 1-67
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/request/KnowledgeConfigPageRequest.java
+  s_e678de9f4144e6::t_1f9ab6de3808b9 1-19
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/request/KnowledgeConfigUpdateRequest.java
+  s_e678de9f4144e6::t_9e2a8a8fb77dc6 1-76
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/request/SyncFailDetailPageRequest.java
+  s_e678de9f4144e6::t_3322d60696cc70 1-19
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/request/SyncRecordPageRequest.java
+  s_e678de9f4144e6::t_d264be7d6590d4 1-19
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/vo/KnowledgeConfigVO.java
+  s_e678de9f4144e6::t_248c8d49eab925 1-50
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/vo/SyncFailDetailVO.java
+  s_e678de9f4144e6::t_994dff7558e1ce 1-23
+ai-knowledge-server/app/core/ai-knowledge-server-model/src/main/java/ps/lylb/ai/knowledge/model/vo/SyncRecordVO.java
+  s_e678de9f4144e6::t_5dbf5cfd49365d 1-34
+ai-knowledge-server/app/core/ai-knowledge-server-service/pom.xml
+  s_e678de9f4144e6::t_fe07b36d4cc395 1-55
+ai-knowledge-server/app/core/ai-knowledge-server-service/src/main/java/ps/lylb/ai/knowledge/service/KnowledgeAuditService.java
+  s_e678de9f4144e6::t_6de30ff30bb5c7 1-24
+ai-knowledge-server/app/core/ai-knowledge-server-service/src/main/java/ps/lylb/ai/knowledge/service/KnowledgeConfigService.java
+  s_e678de9f4144e6::t_104a2c6c28c62d 1-39
+ai-knowledge-server/app/core/ai-knowledge-server-service/src/main/java/ps/lylb/ai/knowledge/service/KnowledgeSyncService.java
+  s_e678de9f4144e6::t_9e7a8bb1ff9f84 1-57
+ai-knowledge-server/app/core/ai-knowledge-server-service/src/main/java/ps/lylb/ai/knowledge/service/SyncRecordService.java
+  s_e678de9f4144e6::t_39f2797401c176 1-44
+ai-knowledge-server/app/core/ai-knowledge-server-service/src/main/java/ps/lylb/ai/knowledge/service/impl/KnowledgeAuditServiceImpl.java
+  s_e678de9f4144e6::t_13333f34fe9078 1-44
+ai-knowledge-server/app/core/ai-knowledge-server-service/src/main/java/ps/lylb/ai/knowledge/service/impl/KnowledgeConfigServiceImpl.java
+  s_e678de9f4144e6::t_dac5c08101549d 1-163
+ai-knowledge-server/app/core/ai-knowledge-server-service/src/main/java/ps/lylb/ai/knowledge/service/impl/KnowledgeSyncServiceImpl.java
+  s_e678de9f4144e6::t_e511f26445a912 1-196
+ai-knowledge-server/app/core/ai-knowledge-server-service/src/main/java/ps/lylb/ai/knowledge/service/impl/SyncRecordServiceImpl.java
+  s_e678de9f4144e6::t_86d62358169ba3 1-169
+ai-knowledge-server/app/service/ai-knowledge-server-facade/pom.xml
+  s_e678de9f4144e6::t_a301292b635057 1-35
+ai-knowledge-server/app/service/ai-knowledge-server-integration/pom.xml
+  s_e678de9f4144e6::t_e10917e11d8f52 1-78
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/DifyKnowledgeClient.java
+  s_e678de9f4144e6::t_3669503881fea4 1-289
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/config/DifyApiConfig.java
+  s_e678de9f4144e6::t_2a6d0f26420df5 1-35
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/config/EmbeddingProperties.java
+  s_e678de9f4144e6::t_9cfa4188d78d4f 1-37
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/config/MilvusProperties.java
+  s_e678de9f4144e6::t_39531234976c9a 1-28
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/dify/DifyCreateDocumentRequest.java
+  s_e678de9f4144e6::t_b19fb32940d275 1-90
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/dify/DifyDatasetResponse.java
+  s_e678de9f4144e6::t_666e0b8e9bcfdf 1-17
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/dify/DifyDocumentMeta.java
+  s_e678de9f4144e6::t_ea2a8102fffbb7 1-25
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/dify/DifyDocumentResponse.java
+  s_e678de9f4144e6::t_bd1bbb1b2af508 1-25
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/dify/DifySegmentBatchRequest.java
+  s_e678de9f4144e6::t_377edfbf98191b 1-32
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/dify/DifySegmentResponse.java
+  s_e678de9f4144e6::t_e090d87eb2f786 1-31
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/dify/DifySegmentUpdateRequest.java
+  s_e678de9f4144e6::t_16f9204bc12b19 1-16
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/embedding/EmbeddingClient.java
+  s_e678de9f4144e6::t_9286f55774fe91 1-103
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/es/EsKnowledgePublisher.java
+  s_e678de9f4144e6::t_f0283c30e51da9 1-223
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/es/EsProperties.java
+  s_e678de9f4144e6::t_24c558d672e14f 1-24
+ai-knowledge-server/app/service/ai-knowledge-server-integration/src/main/java/ps/lylb/ai/knowledge/integration/milvus/MilvusKnowledgePublisher.java
+  s_e678de9f4144e6::t_ea959ded7e7bc6 1-309
+ai-knowledge-server/deploy/deploy.yaml
+  s_e678de9f4144e6::t_281d5ec2afc8a9 1-24
+ai-knowledge-server/deploy/scripts/check_columns.py
+  s_e678de9f4144e6::t_10595c3dd58d1e 1-134
+ai-knowledge-server/deploy/scripts/check_types.py
+  s_e678de9f4144e6::t_a8c994a5b0bc56 1-259
+ai-knowledge-server/deploy/scripts/fix_sql.py
+  s_e678de9f4144e6::t_f2b24c4f322fe8 1-124
+ai-knowledge-server/deploy/scripts/migrate_from_uat.sh
+  s_e678de9f4144e6::t_2dc4debd27cc07 1-67
+ai-knowledge-server/deploy/scripts/sync_failed_tables.py
+  s_e678de9f4144e6::t_35dc153b869e1a 1-184
+ai-knowledge-server/deploy/sql/V2_文档聚合.sql
+  s_e678de9f4144e6::t_b2204fc6888036 1-15
+ai-knowledge-server/deploy/sql/V3_知识生产线.sql
+  s_e678de9f4144e6::t_f5ac224f3b52ff 1-65
+ai-knowledge-server/deploy/sql/init.sql
+  s_e678de9f4144e6::t_05abeed9de3b0b 1-334
+ai-knowledge-server/deploy/sql/test_data.sql
+  s_e678de9f4144e6::t_6f48bf7b7c7506 1-359
+ai-knowledge-server/deploy/sql/数据库映射.md
+  s_e678de9f4144e6::t_1caf69ea1fa16c 1-39
+ai-knowledge-server/dockerfiles/Dockerfile
+  s_e678de9f4144e6::t_a0f537a8cca236 1-38
+ai-knowledge-server/pom.xml
+  s_e678de9f4144e6::t_71662d23ef2012 1-217
+ai-platform-harness/.ai-harness/01_arch_overview.md
+  s_e678de9f4144e6::t_9f52fdf4ee881e 1-108
+ai-platform-harness/.ai-harness/02_code_std.md
+  s_e678de9f4144e6::t_90824a00565662 1-89
+ai-platform-harness/.ai-harness/03_api_std.md
+  s_e678de9f4144e6::t_e7124bfcaf3db2 1-121
+ai-platform-harness/.ai-harness/04_tech_std.md
+  s_e678de9f4144e6::t_76cf9a49ac135e 1-331
+ai-platform-harness/.ai-harness/05_biz_limit.md
+  s_e678de9f4144e6::t_5a8c535f249935 1-110
+ai-platform-harness/.ai-harness/06_ai_constraint.md
+  s_e678de9f4144e6::t_b89c42e2f250d7 1-300
+ai-platform-harness/.ai-harness/07_task_template.md
+  s_e678de9f4144e6::t_4520c195e03555 1-76
+ai-platform-harness/.ai-harness/08_workflow.md
+  s_e678de9f4144e6::t_c035133081965e 1-222
+ai-platform-harness/.gitignore
+  s_e678de9f4144e6::t_74690ae18a6146 1-3
+ai-platform-harness/CLAUDE.md
+  s_e678de9f4144e6::t_c7844ea986c3e0 1-111
+ai-platform-harness/ai-coding/AI-CODING-GUIDE.md
+  s_e678de9f4144e6::t_01eb1150cc1e56 1-411
+ai-platform-harness/ai-coding/output/20260430_知识库同步/1-技术文档/技术方案_知识库同步.md
+  s_e678de9f4144e6::t_d0c60f744b5a09 1-544
+ai-platform-harness/ai-coding/output/20260430_知识库同步/2-任务拆解/AI_TASK_20260430_gateway_auth_ratelimit.md
+  s_e678de9f4144e6::t_98149606fefa18 1-311
+ai-platform-harness/ai-coding/output/20260430_知识库同步/2-任务拆解/AI_TASK_20260430_knowledge_admin_crud.md
+  s_e678de9f4144e6::t_c9c63e61e07095 1-356
+ai-platform-harness/ai-coding/output/20260430_知识库同步/2-任务拆解/AI_TASK_20260430_knowledge_dal.md
+  s_e678de9f4144e6::t_a455d10ecacc1d 1-337
+ai-platform-harness/ai-coding/output/20260430_知识库同步/2-任务拆解/AI_TASK_20260430_knowledge_dify_integration.md
+  s_e678de9f4144e6::t_a283a50dabaa01 1-247
+ai-platform-harness/ai-coding/output/20260430_知识库同步/2-任务拆解/AI_TASK_20260430_knowledge_sync_core.md
+  s_e678de9f4144e6::t_9999c022541dac 1-379
+ai-platform-harness/ai-coding/output/20260430_知识库同步/2-任务拆解/AI_TASK_20260430_knowledge_sync_data.md
+  s_e678de9f4144e6::t_bc64842094cd31 1-723
+ai-platform-harness/ai-coding/output/20260508_K8s服务注册发现/1-技术文档/技术方案_K8s服务注册发现.md
+  s_e678de9f4144e6::t_810a92db3b1b2a 1-104
+ai-platform-harness/ai-coding/output/20260508_K8s服务注册发现/2-任务拆解/AI_TASK_20260508_k8s_service_discovery.md
+  s_e678de9f4144e6::t_8a64bdf9408e9a 1-128
+ai-platform-harness/ai-coding/output/20260513_现有功能需求还原/0-需求文档/需求文档_AI网关.md
+  s_e678de9f4144e6::t_db552d9be678a0 1-102
+ai-platform-harness/ai-coding/output/20260513_现有功能需求还原/0-需求文档/需求文档_知识库服务.md
+  s_e678de9f4144e6::t_e871bbe4b56db7 1-113
+ai-platform-harness/ai-coding/output/20260519_知识库文档聚合/0-需求文档/需求文档_知识库文档聚合.md
+  s_e678de9f4144e6::t_23b6327dc6ec4d 1-92
+ai-platform-harness/ai-coding/output/20260519_知识库文档聚合/1-技术文档/技术方案_知识库文档聚合.md
+  s_e678de9f4144e6::t_80478a02ecfc44 1-328
+ai-platform-harness/ai-coding/output/20260519_知识库文档聚合/2-任务拆解/AI_TASK_20260519_文档聚合.md
+  s_e678de9f4144e6::t_49db2af84cec6e 1-144
+ai-platform-harness/ai-coding/output/20260519_知识库文档聚合/3-代码生成/代码生成报告_20260519.md
+  s_e678de9f4144e6::t_22a5388f8a7b82 1-49
+ai-platform-harness/ai-coding/output/20260519_知识库文档聚合/6-文档沉淀/文档沉淀_知识库文档聚合.md
+  s_e678de9f4144e6::t_d1cb913d32933d 1-47
+ai-platform-harness/ai-coding/output/20260603_retrieval_method配置支持/1-技术文档/技术方案_retrieval_method配置支持.md
+  s_e678de9f4144e6::t_99137a9c39e18d 1-146
+ai-platform-harness/ai-coding/output/20260603_retrieval_method配置支持/2-任务拆解/AI_TASK_20260603_retrieval_method.md
+  s_e678de9f4144e6::t_68327ad5a5cdee 1-62
+ai-platform-harness/ai-coding/output/20260603_retrieval_method配置支持/3-代码生成/代码生成报告_20260603.md
+  s_e678de9f4144e6::t_fa2a2d125083aa 1-50
+ai-platform-harness/ai-coding/output/20261103_Langfuse评测体系/1-技术文档/技术方案_Langfuse评测体系.md
+  s_e678de9f4144e6::t_636211c0232869 1-924
+ai-platform-harness/ai-coding/prompts/0-需求文档/需求校验评审.md
+  s_e678de9f4144e6::t_d3d1ddfcaf93c3 1-57
+ai-platform-harness/ai-coding/prompts/0-需求文档/需求生成.md
+  s_e678de9f4144e6::t_a0ac3bc2b17031 1-86
+ai-platform-harness/ai-coding/prompts/1-技术文档/技术文档生成.md
+  s_e678de9f4144e6::t_30d094979cf372 1-40
+ai-platform-harness/ai-coding/prompts/1-技术文档/技术方案评审.md
+  s_e678de9f4144e6::t_fa5d8915296c8f 1-64
+ai-platform-harness/ai-coding/prompts/2-任务拆解/任务拆解.md
+  s_e678de9f4144e6::t_8b3e705028ab7f 1-64
+ai-platform-harness/ai-coding/prompts/3-代码生成/代码生成.md
+  s_e678de9f4144e6::t_3c3e24e936cd5c 1-81
+ai-platform-harness/ai-coding/prompts/4-验证反馈/1-启动诊断修复.md
+  s_e678de9f4144e6::t_54f8af86d5af59 1-62
+ai-platform-harness/ai-coding/prompts/4-验证反馈/2-代码质量检查.md
+  s_e678de9f4144e6::t_ee820c7b889df2 1-75
+ai-platform-harness/ai-coding/prompts/4-验证反馈/3-业务测试验证.md
+  s_e678de9f4144e6::t_b21e6f18807965 1-95
+ai-platform-harness/ai-coding/prompts/4-验证反馈/4-沉淀总结.md
+  s_e678de9f4144e6::t_e5743f275d4980 1-65
+ai-platform-harness/ai-coding/prompts/5-项目名片/生成项目名片.md
+  s_e678de9f4144e6::t_287ff37f34b7e8 1-102
+ai-platform-harness/ai-coding/prompts/6-文档沉淀/文档沉淀.md
+  s_e678de9f4144e6::t_cdef0397f4e32a 1-71
+ai-platform-harness/ai-coding/scripts/check-entity-leak.sh
+  s_e678de9f4144e6::t_a4fdc58461fd72 1-78
+ai-platform-harness/ai-coding/scripts/check-harness.sh
+  s_e678de9f4144e6::t_e64552943c0f0b 1-145
+.gitignore
+  s_e678de9f4144e6::t_70112ae500ce63 1-10
+ai-guide-server/deploy/scripts/dataset-seeds/guide-retrieval-golden.jsonl
+  s_e678de9f4144e6::t_be40ef3978347e 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "568f976057b032ab1d224a82745fa790b10d4d8e",
+  "prompts": {},
+  "sessions": {
+    "s_e678de9f4144e6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2b06de70-c5de-4b03-81dc-79f253c1d192",
+        "model": "GLM-5.3-Flash"
+      },
+      "human_author": "Leo <lihao@01lb.com.cn>"
+    }
+  }
+}
